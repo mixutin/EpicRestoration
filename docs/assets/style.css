@@ -58,6 +58,7 @@ a:hover { text-decoration-thickness: .16em; }
 @keyframes open { from { opacity: 0; transform: translateY(-.6rem); } }
 .finder-box form { display: flex; align-items: center; gap: .6rem; padding: .5rem .8rem; border-bottom: 1px solid var(--line); }
 .finder-box input { flex: 1; min-width: 0; font: 400 1.15rem var(--text); color: inherit; background: none; border: 0; padding: .6rem 0; outline: none; }
+.finder-box input::-webkit-search-cancel-button { display: none; }
 .finder-box ul { list-style: none; margin: 0; padding: .4rem; overflow: auto; }
 .finder-box li a { display: block; padding: .55rem .8rem; border-radius: 6px; text-decoration: none; color: inherit; }
 .finder-box li a:hover, .finder-box li a.on { background: var(--panel); }
@@ -110,6 +111,7 @@ main { min-width: 0; width: 100%; max-width: 56rem; margin: 0 auto; padding: 1.8
 
 /* Reading */
 h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
 h1 { font: 900 clamp(2.3rem, 5vw, 3.1rem)/1 var(--display); margin: 0 0 .9rem; }
 .prose h2 { font: 700 1.6rem/1.25 var(--text); letter-spacing: -.012em; margin: 2.8rem 0 .7rem; }
 .prose h3 { font: 700 1.2rem/1.3 var(--text); margin: 2.2rem 0 .5rem; }

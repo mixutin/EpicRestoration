@@ -28,7 +28,7 @@
     const d = new DOMParser().parseFromString(await (await fetch(a.href)).text(), "text/html"), page = a.textContent.trim(), rows = [], art = d.querySelector(".prose");
     let cur = { page, title: page, url: a.href, text: "" }; rows.push(cur);
     for (const n of art ? art.children : []) {
-      if (n.matches(".type")) { rows.push({ page, title: n.querySelector("summary code").textContent, url: a.href + "#" + n.id, text: $$("tbody tr, .enum li", n).map(r => $$("td, span", r).length ? r.textContent.replace(/^\s*-?\d+/, "") : r.textContent).join(", ") }); continue; }
+      if (n.matches(".type")) { rows.push({ page, title: n.querySelector("summary code").textContent, url: a.href + "#" + n.id, text: $$("tbody tr, .enum li", n).map(r => r.cells ? [...r.cells].slice(1).map(c => c.textContent).join(" ") : r.lastChild.textContent.trim()).join(", ") }); continue; }
       if (/^H[23]$/.test(n.tagName) && n.id) { cur = { page, title: n.textContent, url: a.href + "#" + n.id, text: "" }; rows.push(cur); continue; }
       if (n.tagName !== "H1") cur.text += " " + [...n.querySelectorAll("td, th, p, li, pre")].concat(n.matches("p, pre") ? n : []).filter(x => !x.closest("script")).map(x => x.textContent).join(" ");
     }
@@ -96,7 +96,7 @@
       const el = e.target.closest(".flag"); if (!el) return;
       flags.forEach(f => f.el.setAttribute("aria-pressed", f.el === el));
       push(flags.find(f => f.el === el), 2.4);
-      const d = el.dataset, b = document.createElement("strong"); b.textContent = "Season " + el.textContent;
+      const d = el.dataset, b = document.createElement("strong"); b.textContent = "Season " + el.textContent + " ";
       out.replaceChildren(b, d.start ? `${day(d.start)} to ${day(d.end)}, ${d.weeks} weeks.` : "Not scheduled. It needs a server to announce it, and that is the first thing we are building.");
     });
     // One gust, left to right, once every banner is up.
