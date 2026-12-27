@@ -6,8 +6,15 @@
 - group: How the game works
   items:
     - { title: Arena, url: /arena.html, icon: swords, text: "Seasons, leagues, rewards and the shutdown switch" }
+    - { title: Inside the arena, url: /arena-internals.html, icon: route, text: "Clock, matchmaking, energy and weekly results" }
+    - { title: Saves and opponents, url: /saves.html, icon: save, text: Player saves and what makes an opponent valid }
+- group: Servers
+  items:
+    - { title: Connecting, url: /connection.html, icon: plug, text: "Addresses, sign-in, tokens and TLS" }
+    - { title: Rovio services, url: /rovio-services.html, icon: cloud, text: "Cloud saves, leaderboards, matchmaking and mailbox" }
     - { title: Server messages, url: /server-messages.html, icon: radio-tower, text: Every message between the game and its server }
     - { title: Asset service, url: /asset-service.html, icon: cloud-download, text: How the game downloads its data }
+    - { title: Changing the address, url: /client-patching.html, icon: wrench, text: Point your own copy at another server }
 - group: Data
   items:
     - { title: File format, url: /file-format.html, icon: binary, text: Read the game's files byte by byte }

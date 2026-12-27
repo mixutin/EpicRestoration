@@ -8,6 +8,8 @@ description: How arena seasons are configured, which switches control them and w
 Arena seasons are defined by one table that the server sends. The rules below are the values
 in the last file, with the names used in the game's code, where the arena is called PvP.
 
+[Inside the arena]({{ '/arena-internals.html' | relative_url }}) explains how the game uses these values.
+
 ## Why it closed
 
 There are two separate mechanisms in the game:
@@ -34,7 +36,7 @@ describes one season. These are the values for season 29.
 | `SeasonTurnAmount` | 10, one per week | No: 10 to 14 |
 | `MaximumMatchmakingPlayers` | 24 | Yes |
 | `MaxLeague` | 6 | Yes |
-| `TimeTillMatchmakingBattleRefreshes` | 1,200 | Yes |
+| `TimeTillMatchmakingBattleRefreshes` | 1,200 seconds | Yes |
 | `HourOfDayToRefreshEnergyAndObjectives` | 20 | Yes |
 | `MaxMatchmakingDifficulty` | 3 | Yes |
 | `OfflineGetBattleFunction` | `get_battle_by_powerlevel_difficulty_{value_1}` | 26 of 29 |
@@ -43,8 +45,8 @@ describes one season. These are the values for season 29.
 | `RerollResultCostMax` | 50 | Yes |
 | `TrophyId` | 9 | No |
 
-`MatchmakingStrategy` and the online matchmaking fields are missing from every season, so
-the game uses its built-in defaults for them.
+`MatchmakingStrategy` and the online matchmaking fields are missing from every season. The game
+finds one opponent at a time through the `OfflineGetBattleFunction` instead.
 
 ### Leagues and rewards
 
@@ -121,7 +123,4 @@ The `PvPObjectives` table has 111 objectives built from 24 kinds of goal, such a
 
 ## Not known yet
 
-- The built-in matchmaking defaults
-- How an opponent's team is stored and sent
-- How arena points are calculated
-- What `TimeTillMatchmakingBattleRefreshes` is measured in (probably seconds)
+- How many points a win gives

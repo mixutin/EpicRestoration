@@ -15,12 +15,12 @@ game restoration projects can use it.
 | [Preserved files]({{ '/preservation.html' | relative_url }}) | Started |
 | [File format]({{ '/file-format.html' | relative_url }}) and [types]({{ '/reference.html' | relative_url }}) | Names and numbers complete, meanings mostly not described |
 | [Arena and event schedule]({{ '/schedule.html' | relative_url }}) | Complete for the last known file |
-| [Asset service]({{ '/asset-service.html' | relative_url }}) | Partly known |
-| Login and accounts | Being researched |
-| [Arena]({{ '/arena.html' | relative_url }}) | Settings known, matchmaking and scoring being researched |
-| Save files | Being researched |
-| [Server messages]({{ '/server-messages.html' | relative_url }}) | Fields known, addresses and signing being researched |
-| Changing the client's server address | Being researched |
+| [Asset service]({{ '/asset-service.html' | relative_url }}) | Known from code, not tested |
+| [Sign-in]({{ '/connection.html' | relative_url }}) and [Rovio services]({{ '/rovio-services.html' | relative_url }}) | Known from code, not tested |
+| [Arena]({{ '/arena.html' | relative_url }}) and [how it runs]({{ '/arena-internals.html' | relative_url }}) | Known from code, points per win missing |
+| [Save files]({{ '/saves.html' | relative_url }}) | Format known, merging unknown |
+| [Server messages]({{ '/server-messages.html' | relative_url }}) | Known from code, not tested |
+| [Changing the server address]({{ '/client-patching.html' | relative_url }}) | Worked out, not tested |
 | Battle rules and formulas | Not started |
 
 ## Writing up a finding

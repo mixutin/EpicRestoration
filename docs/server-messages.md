@@ -5,13 +5,59 @@ description: The messages between the game and Chimera's game server, with field
 
 # Server messages
 
-The game talks to two backends. Rovio's handles accounts and downloads. A
-second one, built by the game's developer Chimera, handles arena scores, event scores and
-bosses. This page covers the messages of the second one.
+The game talks to two backends. [Rovio's services]({{ '/rovio-services.html' | relative_url }}) handle
+accounts, saves and downloads. A second one, built by the game's developer Chimera, handles arena
+scores, event scores and bosses. This page covers the second one.
 
-> These definitions come from the serializer attributes in version 3.0.1. The web
-> addresses, headers and signing rules are still being checked and are not listed here.
+> Read from the program code of version 3.0.1 and checked by a second reader. **None of it has been
+> tested against a running game yet.** Rows marked *likely* are conclusions, not direct readings.
 {:.info}
+
+## Requests
+
+All paths follow the [Chimera address]({{ '/connection.html' | relative_url }}#three-separate-addresses).
+
+| Method | Path | Purpose |
+| --- | --- | --- |
+| GET | `auth` | Sign in |
+| POST | `pvp/score` | Add arena points and get a leaderboard |
+| GET | `pvp/leaderboard` | Read an arena leaderboard |
+| POST | `event/score` | Add event points and get a leaderboard |
+| GET | `event/leaderboard` | Read an event leaderboard |
+| POST | `event/boss` | Report a boss defeat |
+| GET | `event/boss` | Read the list of boss defeats |
+
+POST bodies and all answers are plain protobuf. GET requests put the same fields in the address, with
+the exact names used below:
+
+```
+GET pvp/leaderboard?LeaderboardId=lb1&v=1.3.5&Signature=&ClientVersion=3.0.1&PlatformName=&
+```
+
+There is no compression, encryption or signature. `Signature` exists as a field, but the game never
+fills it in. `v` is the API version.
+
+### Headers
+
+| Header | Value |
+| --- | --- |
+| `Content-Type` | `application/x-protobuf` |
+| `PlayerId` | The player ID from Rovio sign-in |
+| `RovioAccessToken` | The Rovio access token |
+| `AuthToken` | The token from `auth`, or empty |
+
+### Rules for a server
+
+| Rule | If it is broken |
+| --- | --- |
+| Always include the right numbered sub-message, even if it is empty | The game does nothing: neither success nor error |
+| Send `Result` 7 for success | The game treats it as an error |
+| Use only result codes 0 to 12 | The game does nothing |
+| List each player once | The answer *likely* cannot be read |
+| Put errors in `Result` and answer with status 200 | The game *likely* sees every other status as a timeout |
+
+The game signs in once at startup. If that fails, it sends no arena or event requests until the next
+Rovio sign-in. It never renews a rejected token by itself, so a token should outlast a long session.
 
 ## Every request
 
@@ -154,6 +200,13 @@ message AddEventScoreResponseDto {
 
 ## Leaderboards
 
+The answers list player IDs without scores or names. The game gets those from
+[Rovio's leaderboard and save services]({{ '/rovio-services.html' | relative_url }}), so both backends must
+use the same IDs. A leaderboard needs at least two players.
+
+The `bool` marks a player as a **cheater**. The player stays on the board. The list may include the
+player who asked.
+
 ```
 message GetLeaderboardRequestDto {
   string LeaderboardId = 1;
@@ -178,6 +231,6 @@ message GetBossDefeatLogResponseDto {
 
 ## Not known yet
 
-- What the `bool` in a leaderboard entry means
-- What `v` holds, and how `Signature` is calculated
-- When the game sends `Hello` and `Ping`, which are separate message types
+- How the original server chose the players on a leaderboard, and how many
+- What the number in a boss defeat means; it is *likely* a time
+- How the game treats error statuses such as 401 and 500
