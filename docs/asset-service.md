@@ -1,3 +1,8 @@
+---
+title: Asset service
+description: How the game downloads its data, and what is known about event packs.
+---
+
 # Asset service notes
 
 How the 3.0.1 client gets its downloadable data. Checked on 2026-12-27.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Pages">
+    {% for item in site.data.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}<a href="{{ site.repo_url }}">GitHub</a>
+  </nav>
+</header>
+<main id="content">
+{{ content }}
+</main>
+<footer>
+  <p>Unofficial, non-commercial fan project. Not affiliated with or endorsed by Rovio Entertainment, which owns Angry Birds.</p>
+  <p><a href="{{ site.repo_url }}/blob/main/docs/{{ page.path }}">View this page's source</a></p>
+</footer>
+</body>
+</html>

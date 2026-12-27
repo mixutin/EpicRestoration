@@ -7,6 +7,8 @@ saves, plus new multiplayer features later.
 - **Server:** Cloudflare Workers (planned)
 - **Client:** a patch applied to your own copy of the game, installed as a separate app (planned)
 
+**Website:** https://mixutin.github.io/EpicRestoration/
+
 **Status:** research. There is nothing to play yet.
 
 This repository contains only our own code and notes. It does not contain the

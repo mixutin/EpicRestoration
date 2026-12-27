@@ -1,0 +1,12 @@
+- name: Arena opens
+  state: In progress
+  text: A test server answers the game, and a patched client reaches the arena screen.
+- name: Arena works
+  state: Planned
+  text: Accounts, cloud saves, matchmaking, leagues and seasons. Bots fill in while there are few players.
+- name: Events return
+  state: Planned
+  text: A new event schedule, event leaderboards and shared boss fights.
+- name: New multiplayer
+  state: Planned
+  text: Friend battles, clans and co-op raids. Live battles come last.
