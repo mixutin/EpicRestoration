@@ -1,17 +1,17 @@
 - group: Project
   items:
-    - { title: Overview, url: / }
-    - { title: Self-hosting, url: /self-hosting.html }
-    - { title: Contribute, url: /contributing.html }
+    - { title: Overview, url: /, icon: house, text: What this project is and where it stands }
+    - { title: Self-hosting, url: /self-hosting.html, icon: server, text: "The plan for your own server, rules and admin tools" }
+    - { title: Contribute, url: /contributing.html, icon: users, text: Add findings and see what is still unknown }
 - group: How the game works
   items:
-    - { title: Arena, url: /arena.html }
-    - { title: Server messages, url: /server-messages.html }
-    - { title: Asset service, url: /asset-service.html }
+    - { title: Arena, url: /arena.html, icon: swords, text: "Seasons, leagues, rewards and the shutdown switch" }
+    - { title: Server messages, url: /server-messages.html, icon: radio-tower, text: Every message between the game and its server }
+    - { title: Asset service, url: /asset-service.html, icon: cloud-download, text: How the game downloads its data }
 - group: Data
   items:
-    - { title: File format, url: /file-format.html }
-    - { title: Tables, url: /game-data.html }
-    - { title: Type reference, url: /reference.html }
-    - { title: Schedule, url: /schedule.html }
-    - { title: Preserved files, url: /preservation.html }
+    - { title: File format, url: /file-format.html, icon: binary, text: Read the game's files byte by byte }
+    - { title: Tables, url: /game-data.html, icon: table-2, text: All 56 balance and event tables }
+    - { title: Type reference, url: /reference.html, icon: braces, text: "Every type, field number and enum value" }
+    - { title: Schedule, url: /schedule.html, icon: calendar-days, text: Every arena season and event type }
+    - { title: Preserved files, url: /preservation.html, icon: archive, text: Checksums for the game and its data }

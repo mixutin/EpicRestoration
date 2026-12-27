@@ -11,6 +11,7 @@ bosses. This page covers the messages of the second one.
 
 > These definitions come from the serializer attributes in version 3.0.1. The web
 > addresses, headers and signing rules are still being checked and are not listed here.
+{:.info}
 
 ## Every request
 
@@ -57,7 +58,8 @@ message BaseResponseDto {
 
 ### Result codes
 
-Success is 7, not 0. If the field is missing, it reads as 0, which is `Fail`.
+> Success is 7, not 0. If the field is missing, it reads as 0, which is `Fail`.
+{:.tip}
 
 | Value | Name |
 | ---: | --- |

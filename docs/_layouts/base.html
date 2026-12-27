@@ -5,22 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
-<meta name="theme-color" content="#14485e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d8452e' d='M5 2h22v28l-11-8-11 8z'/%3E%3C/svg%3E">
-<link rel="preload" href="{{ '/assets/fonts/londrina-solid-900.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preload" href="{{ '/assets/fonts/atkinson-next.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script defer src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </head>
-<body class="{{ page.layout }}">
+<body data-icons="{{ '/assets/icons.svg' | relative_url }}">
 <a class="skip" href="#content">Skip to content</a>
 <header class="top">
+  <button type="button" class="tool menu-btn" id="menu" aria-expanded="false" aria-controls="side" aria-label="Pages">{% include icon.html name="menu" %}</button>
   <a class="brand" href="{{ '/' | relative_url }}"><svg viewBox="0 0 22 28" aria-hidden="true"><path d="M0 0h22v28l-11-8-11 8z"/></svg>{{ site.title }}</a>
-  <details class="menu"><summary>Menu</summary><nav aria-label="All pages">{% include nav.html %}</nav></details>
+  <button type="button" class="search-btn" id="search" aria-label="Search">{% include icon.html name="search" %}<span>Search</span><kbd>Ctrl K</kbd></button>
+  <button type="button" class="tool" id="theme" aria-label="Switch between light and dark">{% include icon.html name="moon" %}</button>
+  <a class="tool" href="{{ site.repo_url }}" aria-label="Source on GitHub">{% include icon.html name="git-branch" %}<span>GitHub</span></a>
 </header>
+<div class="shell">
+<nav class="side" id="side" aria-label="Pages">{% include nav.html %}</nav>
+{% assign flat = "" | split: "" %}{% for g in site.data.nav %}{% for item in g.items %}{% assign flat = flat | push: item %}{% if item.url == page.url or item.url == "/" and page.url == "/index.html" %}{% assign group = g.group %}{% assign here = item %}{% assign at = flat.size | minus: 1 %}{% endif %}{% endfor %}{% endfor %}
+<main id="content">
+{% if here %}<p class="crumb">{% include icon.html name=here.icon %}{{ group }}</p>{% endif %}
+<article class="prose">
 {{ content }}
+</article>
+{% if here %}<nav class="pager" aria-label="Previous and next page">{% if at > 0 %}{% assign i = at | minus: 1 %}{% assign p = flat[i] %}<a class="prev" href="{{ p.url | relative_url }}">{% include icon.html name="chevron-left" %}<span><small>Previous</small>{{ p.title }}</span></a>{% endif %}{% assign i = at | plus: 1 %}{% if flat[i] %}{% assign p = flat[i] %}<a class="nextp" href="{{ p.url | relative_url }}"><span><small>Next</small>{{ p.title }}</span>{% include icon.html name="chevron-right" %}</a>{% endif %}</nav>{% endif %}
 <footer class="foot">
+  <p><a href="{{ site.repo_url }}/edit/main/docs/{{ page.path }}">{% include icon.html name="pencil" %}Edit this page</a></p>
   <p>Unofficial, non-commercial fan project. Not affiliated with or endorsed by Rovio Entertainment, which owns Angry Birds.</p>
-  <p><a href="{{ site.repo_url }}/blob/main/docs/{{ page.path }}">View this page's source</a></p>
 </footer>
+</main>
+<aside class="toc" aria-label="On this page" hidden><h2>{% include icon.html name="list" %}On this page</h2><ol></ol></aside>
+</div>
+<dialog class="finder-box" id="finder" aria-label="Search the docs">
+  <form method="dialog"><label for="q">{% include icon.html name="search" %}<span class="vh">Search the docs</span></label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search pages, tables and fields"><button class="tool" aria-label="Close">{% include icon.html name="x" %}</button></form>
+  <ul id="results"></ul>
+</dialog>
 </body>
 </html>

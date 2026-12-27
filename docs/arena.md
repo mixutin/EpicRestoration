@@ -18,9 +18,11 @@ There are two separate mechanisms in the game:
    `ActivateArenaSunset`. In both the packed file and the last downloaded file its value is
    missing, which reads as **off**.
 
-So the data points to the schedule running out, not to the switch. The server can also answer
-with result code 12, `PvpDisabled`. We have not yet tested whether a new season is enough to
-open the arena.
+> The data points to the schedule running out, not to the switch. We have not yet tested
+> whether a new season is enough to open the arena.
+{:.tip}
+
+The server can also answer with result code 12, `PvpDisabled`.
 
 ## Season settings
 

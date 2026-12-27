@@ -1,6 +1,72 @@
 (() => {
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const still = matchMedia("(prefers-reduced-motion: reduce)");
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  const icon = name => {
+    const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), u = document.createElementNS(NS, "use");
+    s.setAttribute("class", "icon"); s.setAttribute("aria-hidden", "true"); u.setAttribute("href", document.body.dataset.icons + "#" + name); s.append(u); return s;
+  };
+
+  // Light and dark
+  const theme = document.getElementById("theme"), root = document.documentElement;
+  const dark = () => (root.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")) === "dark";
+  const face = () => theme.replaceChildren(icon(dark() ? "sun" : "moon"));
+  theme.addEventListener("click", () => { root.dataset.theme = dark() ? "light" : "dark"; try { localStorage.setItem("theme", root.dataset.theme); } catch {} face(); });
+  face();
+
+  // Page list on small screens
+  const menu = document.getElementById("menu");
+  const setMenu = on => { document.body.classList.toggle("menu-open", on); menu.setAttribute("aria-expanded", on); menu.replaceChildren(icon(on ? "x" : "menu")); };
+  menu.addEventListener("click", e => { e.stopPropagation(); setMenu(!document.body.classList.contains("menu-open")); });
+  document.addEventListener("click", e => { if (document.body.classList.contains("menu-open") && !e.target.closest(".side")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && document.body.classList.contains("menu-open")) { setMenu(false); menu.focus(); } });
+
+  // Search: reads the other pages the first time it opens
+  const box = document.getElementById("finder"), q = document.getElementById("q"), list = document.getElementById("results");
+  let index = null, sel = 0;
+  const load = () => index ||= Promise.all($$(".side a").map(async a => {
+    const d = new DOMParser().parseFromString(await (await fetch(a.href)).text(), "text/html"), page = a.textContent.trim(), rows = [], art = d.querySelector(".prose");
+    let cur = { page, title: page, url: a.href, text: "" }; rows.push(cur);
+    for (const n of art ? art.children : []) {
+      if (n.matches(".type")) { rows.push({ page, title: n.querySelector("summary code").textContent, url: a.href + "#" + n.id, text: $$("tbody tr, .enum li", n).map(r => $$("td, span", r).length ? r.textContent.replace(/^\s*-?\d+/, "") : r.textContent).join(", ") }); continue; }
+      if (/^H[23]$/.test(n.tagName) && n.id) { cur = { page, title: n.textContent, url: a.href + "#" + n.id, text: "" }; rows.push(cur); continue; }
+      if (n.tagName !== "H1") cur.text += " " + [...n.querySelectorAll("td, th, p, li, pre")].concat(n.matches("p, pre") ? n : []).filter(x => !x.closest("script")).map(x => x.textContent).join(" ");
+    }
+    return rows;
+  })).then(r => r.flat());
+  const lit = (s, w) => { const f = document.createDocumentFragment(), i = s.toLowerCase().indexOf(w); if (i < 0) f.append(s); else f.append(s.slice(0, i), el("mark", {}, s.slice(i, i + w.length)), s.slice(i + w.length)); return f; };
+  const results = async () => {
+    const w = q.value.trim().toLowerCase(); let rows;
+    try { rows = await load(); } catch { index = null; list.replaceChildren(el("li", { className: "none" }, "Search could not load the pages. Check your connection and try again.")); return; }
+    if (w !== q.value.trim().toLowerCase()) return;
+    const hits = !w ? rows.filter(r => r.title === r.page) : rows.map(r => { const t = r.title.toLowerCase(), i = r.text.toLowerCase().indexOf(w); return { ...r, i, k: t === w ? 4 : t.startsWith(w) ? 3 : t.includes(w) ? 2 : i >= 0 ? 1 : 0 }; }).filter(r => r.k).sort((a, b) => b.k - a.k);
+    sel = 0;
+    list.replaceChildren(...hits.slice(0, 30).map((r, n) => {
+      const a = el("a", { href: r.url }, el("strong", {}, w ? lit(r.title, w) : r.title));
+      if (r.title !== r.page || r.i >= 0) a.append(el("span", {}, r.title !== r.page ? r.page + (r.i >= 0 && w ? ": " : "") : "", w && r.i >= 0 ? lit(r.text.slice(Math.max(0, r.i - 40), r.i + 80).replace(/\s+/g, " ").trim(), w) : ""));
+      a.classList.toggle("on", !n); return el("li", {}, a);
+    }));
+    if (!hits.length) list.append(el("li", { className: "none" }, "Nothing found. Try part of a field name, such as score or league."));
+  };
+  const openSearch = () => { setMenu(false); if (!box.open) box.showModal(); q.select(); results(); };
+  document.getElementById("search").addEventListener("click", openSearch);
+  addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") { e.preventDefault(); openSearch(); } });
+  q.addEventListener("input", results);
+  q.addEventListener("keydown", e => {
+    const L = $$("a", list); if (!L.length) return;
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); L[sel].classList.remove("on"); sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + L.length) % L.length; L[sel].classList.add("on"); L[sel].scrollIntoView({ block: "nearest" }); }
+    if (e.key === "Enter") { e.preventDefault(); L[sel].click(); }
+  });
+  list.addEventListener("click", e => { if (e.target.closest("a")) box.close(); });
+  box.addEventListener("click", e => { if (e.target === box) box.close(); });
+
+  // Callouts, copy buttons and heading links
+  $$(".prose blockquote").forEach(b => { const kids = [...b.childNodes]; b.replaceChildren(icon(b.classList.contains("warning") ? "triangle-alert" : b.classList.contains("tip") ? "lightbulb" : "info"), el("div", {}, ...kids)); });
+  $$(".prose pre").forEach(p => {
+    const host = p.closest(".highlighter-rouge") || p, wrap = el("div", { className: "code" }), b = el("button", { type: "button", className: "tool copy" }, icon("copy"));
+    b.setAttribute("aria-label", "Copy"); host.replaceWith(wrap); wrap.append(host, b);
+    b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(p.textContent.trimEnd()); b.replaceChildren(icon("check")); b.setAttribute("aria-label", "Copied"); } catch { b.setAttribute("aria-label", "Copy failed"); } setTimeout(() => { b.replaceChildren(icon("copy")); b.setAttribute("aria-label", "Copy"); }, 1600); });
+  });
 
   // Season banners: they swing when the pointer or a gust passes, and settle like cloth.
   const ropes = document.getElementById("ropes");
@@ -45,7 +111,8 @@
       a.href = "#" + h.id; a.textContent = h.textContent; if (h.tagName === "H3") li.className = "l3";
       li.append(a); toc.querySelector("ol").append(li); return [h, a];
     }));
-    toc.hidden = false;
+    toc.hidden = false; toc.closest(".shell").classList.add("has-toc");
+    heads.forEach(h => { const a = el("a", { className: "anchor", href: "#" + h.id }, icon("link")); a.setAttribute("aria-label", "Link to this section"); h.append(a); });
     const mark = () => { const cur = heads.filter(h => h.getBoundingClientRect().top < 140).pop() || heads[0]; links.forEach((a, h) => a.classList.toggle("on", h === cur)); };
     addEventListener("scroll", mark, { passive: true }); mark();
   }

@@ -3,11 +3,18 @@ title: Overview
 layout: home
 ---
 
-**There is nothing to play or download yet.** We are working out what the game
-expects from its server.
+> **There is nothing to play or download yet.** We are working out what the game
+> expects from its server.
+{:.warning}
 
 We also document everything we learn about the game, so other restoration
 projects can use it. [You can help]({{ '/contributing.html' | relative_url }}).
+
+## Start here
+
+<ul class="cards">
+{% for g in site.data.nav %}{% for item in g.items %}{% unless item.url == "/" %}<li><a href="{{ item.url | relative_url }}">{% include icon.html name=item.icon %}<strong>{{ item.title }}</strong><span>{{ item.text }}</span></a></li>
+{% endunless %}{% endfor %}{% endfor %}</ul>
 
 ## The road back
 

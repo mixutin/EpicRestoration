@@ -5,7 +5,8 @@ description: The plan for running your own server, changing the rules and using 
 
 # Host your own server
 
-**This is the plan. None of it is built yet.** Names and defaults will change.
+> **This is the plan. None of it is built yet.** Names and defaults will change.
+{:.warning}
 
 The goal is a complete server that anyone can run, to play alone or with friends.
 You choose the rules, and you control your own players and data.
