@@ -1,0 +1,24 @@
+# Settings come from a file named .env next to this one. See README.md.
+services:
+  epic:
+    build: .
+    restart: unless-stopped
+    init: true
+    # Enough for the largest uploads at once. Without a limit, an attack could take the memory of the whole VPS.
+    mem_limit: 512m
+    pids_limit: 100
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    # Only this computer can connect. An HTTPS proxy on the same machine passes players on.
+    ports: ["127.0.0.1:8787:8787"]
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?set PUBLIC_ORIGIN in .env}
+      ADMIN_PASSWORD_HASH: ${ADMIN_PASSWORD_HASH:-}
+      TRUST_PROXY: "1"
+    volumes:
+      - data:/data
+      - ../game-files/server:/game:ro
+volumes:
+  data:

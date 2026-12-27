@@ -1,0 +1,12 @@
+data/
+backup/
+.wrangler/
+.dev.vars*
+.env*
+*.db
+*.db-*
+*.sqlite*
+*.sql
+!migrations/*.sql
+rules.json
+save.json

@@ -1,0 +1,14 @@
+{
+  "name": "epicrestoration-server",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "start": "node src/node.ts",
+    "dev:cloudflare": "wrangler d1 migrations apply epic --local && wrangler dev --ip 127.0.0.1 --port 8787",
+    "load-data": "node src/load-data.ts",
+    "export-settings": "node src/export-settings.ts",
+    "hash-password": "node src/hash-password.ts",
+    "test": "node --test \"test/*.test.ts\""
+  }
+}

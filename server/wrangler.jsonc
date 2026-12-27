@@ -1,0 +1,14 @@
+{
+  "name": "epic-server",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "send_metrics": false,
+  // Cloudflare's own request logs would store full addresses with player IDs. src/app.ts logs a clean line instead.
+  "observability": { "enabled": false },
+  "dev": { "ip": "127.0.0.1", "port": 8787 },
+  // Replace the ID with the one that "wrangler d1 create epic" prints.
+  "d1_databases": [{ "binding": "DB", "database_name": "epic", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }],
+  "r2_buckets": [{ "binding": "FILES", "bucket_name": "epic-files" }],
+  // Your public address, for example https://epic.example.com. ADMIN_PASSWORD_HASH is a secret: "wrangler secret put".
+  "vars": { "PUBLIC_ORIGIN": "http://127.0.0.1:8787" }
+}
