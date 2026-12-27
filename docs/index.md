@@ -3,8 +3,8 @@ title: Overview
 layout: home
 ---
 
-> **There is nothing to play or download yet.** We are working out what the game
-> expects from its server.
+> **There is nothing to play yet.** The server, admin page and patch tool are built. Next is the first test
+> with the real game.
 {:.warning}
 
 We also document everything we learn about the game, so other restoration
@@ -36,8 +36,8 @@ The [asset service notes]({{ '/asset-service.html' | relative_url }}) describe h
 
 ## How it will work
 
-- **Server:** our own code, which you will be able to host on Cloudflare Workers or a
-  VPS. See the [self-hosting plan]({{ '/self-hosting.html' | relative_url }}).
+- **Server:** our own code, which you host at home, on a VPS or on Cloudflare Workers. See
+  [Self-hosting]({{ '/self-hosting.html' | relative_url }}).
 - **Client:** a patch applied to a copy of the game you already have, installed as
   a separate app beside the original.
 

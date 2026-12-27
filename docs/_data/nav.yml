@@ -1,13 +1,15 @@
 - group: Project
   items:
     - { title: Overview, url: /, icon: house, text: What this project is and where it stands }
-    - { title: Self-hosting, url: /self-hosting.html, icon: server, text: "The plan for your own server, rules and admin tools" }
+    - { title: Self-hosting, url: /self-hosting.html, icon: server, text: "Run your own server, with your rules and admin tools" }
+    - { title: Settings, url: /settings.html, icon: sliders-horizontal, text: "Every rule a host can change, and the presets" }
     - { title: Contribute, url: /contributing.html, icon: users, text: Add findings and see what is still unknown }
 - group: How the game works
   items:
     - { title: Arena, url: /arena.html, icon: swords, text: "Seasons, leagues, rewards and the shutdown switch" }
     - { title: Inside the arena, url: /arena-internals.html, icon: route, text: "Clock, matchmaking, energy and weekly results" }
     - { title: Saves and opponents, url: /saves.html, icon: save, text: Player saves and what makes an opponent valid }
+    - { title: Gifts and currencies, url: /gifts.html, icon: gift, text: Item names and how a server gives them }
 - group: Servers
   items:
     - { title: Connecting, url: /connection.html, icon: plug, text: "Addresses, sign-in, tokens and TLS" }

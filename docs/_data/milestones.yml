@@ -1,12 +1,12 @@
 - name: Arena opens
   state: In progress
-  text: A test server answers the game, and a patched client reaches the arena screen.
+  text: The server and the patch are built. Next, a patched copy connects and reaches the arena screen.
 - name: Arena works
   state: Planned
   text: Accounts, cloud saves, matchmaking, leagues and seasons. Bots fill in while there are few players.
 - name: Self-hosted release
   state: Planned
-  text: Run the server on Cloudflare or a VPS, change its rules with settings, and use admin tools.
+  text: The server, settings and admin page exist. They still need testing with the game and an easier setup.
 - name: Events return
   state: Planned
   text: A new event schedule, event leaderboards and shared boss fights.

@@ -1,70 +1,94 @@
 ---
 title: Self-hosting
-description: The plan for running your own server, changing the rules and using admin tools.
+description: Run your own server at home, on a VPS or on Cloudflare, with your own rules and admin tools.
 ---
 
 # Host your own server
 
-> **This is the plan. None of it is built yet.** Names and defaults will change.
+> **The server is built, but the game has not connected to it yet.** Its automated tests pass on Node and on a local
+> copy of Cloudflare Workers. Wait for the first game test before you invite friends.
 {:.warning}
 
-The goal is a complete server that anyone can run, to play alone or with friends.
-You choose the rules, and you control your own players and data.
+One server lets you play alone or with friends. You choose the rules, and you control your players and data.
 
-## Where it will run
+[Open the full host guide]({{ site.repo_url }}/blob/main/server/README.md) for every command.
 
-| | Cloudflare Workers | VPS or home computer |
+## Where it runs
+
+| | Home computer or VPS | Cloudflare Workers |
 | --- | --- | --- |
-| Good for | No machine to look after | Full control of the data |
-| Setup | Deploy from the command line | Start one Docker container |
-| Storage | Cloudflare D1 | One SQLite file |
+| Good for | Full control of the data | No machine to look after |
+| Needs | Node 26, or Docker | A Cloudflare account and Wrangler |
+| Player data | One SQLite file | Cloudflare D1 |
+| Game files | A folder | Cloudflare R2, which may ask for a payment method |
+| Tested so far | Node on Windows; Docker not yet | Only on a local copy of Workers |
 
-Both will use the same game code and settings. Only the storage and startup parts
-will differ.
+Both use the same code, database layout and settings.
 
-## Settings for the host
+## What you have to supply
 
-Every change to the original rules will be a setting. A `classic` preset will keep
-the original rules, so changes are always a choice.
+1. **The game:** the APK and OBB of version 3.0.27463.4821. [Preserved files]({{ '/preservation.html' | relative_url }})
+   lists the checksums.
+2. **Six data files** that the original server sent while it was online.
 
-| Group | Examples |
+> The six data files are **not inside the game**, and we cannot share them. A device that played this version may
+> still have them. This stops many people from hosting today, and we want to remove the need for them.
+{:.warning}
+
+## Start it on your own computer
+
+In the project folder:
+
+```
+python -I tools/unpack_game.py path/to/main.4821.com.rovio.gold.obb
+python -I tools/make_data.py
+cd server
+npm run load-data
+npm start
+```
+
+The server then answers at `http://127.0.0.1:8787`, and only that computer can reach it. There are no packages to install.
+
+## Rules
+
+There are {{ site.data.settings.size }} [settings]({{ '/settings.html' | relative_url }}) and three presets:
+
+| Preset | For |
 | --- | --- |
-| Access | Private with invite codes, or open; player limit |
-| Progress | Experience, coin and loot multipliers; energy costs |
-| Arena | Season length, energy, matchmaking range, league rewards, number of bots |
-| Events | Which events run, how often, and how strong bosses are |
-| Shop | Prices and offers, using in-game currency only |
-| Friends | Friend battles, gifts, shared bosses, clans |
+| `classic` | The original rules, as far as we know them |
+| `friends` | A private group. You approve new players, and friends can meet in the arena |
+| `solo` | One player with bots and faster progress |
 
-The game downloads its [balance tables and schedule]({{ '/game-data.html' | relative_url }})
-from its server, so many of these may need no change to the game itself. We still
-have to test which edited values it accepts.
+You also choose who can join: anyone, people with your invite code, people you approve, or nobody new.
 
-## Admin tools
+## Admin page
 
-- Give or remove coins, gems, items and experience, for yourself or another player
-- Start or end an arena season or event
-- Send gifts and announcements
-- Reset, remove or ban a player
-- Back up and restore the server
+The page is at `/admin` and stays off until you set a password. There is no default password.
 
-Admin actions will need a separate admin login and will be written to a log. The
-host will create the first admin during setup, and there will be no default password.
+| Section | What you can do |
+| --- | --- |
+| Players | Search, rename, approve, ban and delete |
+| Gifts | Give coins, lucky coins, friendship essence, shards and some items to one player or everyone |
+| Settings | Change rules, compare presets and download the rules file |
+| Arena | See the season, rounds and scores, reset a leaderboard, and turn bots on or off |
+| Action log | See every admin change |
 
-How changes reach a player depends on how the game merges its save with the server's
-copy. That is still being researched.
+[Gifts and currencies]({{ '/gifts.html' | relative_url }}) explains why the amounts are fixed.
 
 ## Multiplayer
 
-| Feature | Expected work |
+| Feature | State |
 | --- | --- |
-| Arena against friends' saved teams | Server, if the original arena code can be reused |
-| Shared boss with a common health bar | Server, if the original boss event can be reused |
-| Clans and clan leaderboards | Server and new screens in the game |
-| Co-op raids | Server and new screens in the game |
-| Live battles | Large change to the game's battle code |
+| Arena against friends' saved teams | Built on the server, not tested in the game |
+| Friends on the same leaderboard | Planned |
+| Shared boss with one health bar | Planned |
+| Clans and clan leaderboards | Planned, needs new screens in the game |
+| Co-op raids | Planned, needs new screens in the game |
+| Live battles | Planned last, needs large changes to the battle code |
 
-## What you will need to supply
+## Good to know
 
-Your own copy of the game. The project will provide the server and a patch, not the
-game or its artwork.
+- **Scores can be faked.** The game reports points, not battles. The server limits them but cannot prove they are honest.
+- **A device ID works like a password.** There is no email login yet.
+- **Use HTTPS** for any server that others can reach. Without it, logins and saves can be read on the way.
+- **The game files belong to Rovio**, even after editing. Think about that before you put them on a public server.
