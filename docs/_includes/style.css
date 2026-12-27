@@ -125,7 +125,7 @@ th { font-weight: 700; border-bottom: 3px solid var(--ink); }
 th, td { text-align: left; vertical-align: top; padding: .5rem 1rem .5rem 0; }
 td { border-bottom: 1px solid var(--line); }
 tbody tr:hover { background: var(--panel); }
-@media (max-width: 40rem) { .prose table { display: block; overflow-x: auto; } td { min-width: 5.5rem; } .type table code { font-size: .84em; padding: 0; background: none; } }
+@media (max-width: 40rem) { .prose table { display: block; overflow-x: auto; } td { min-width: 5.5rem; } .prose td:first-child:has(code) { min-width: 11rem; } .type table code { font-size: .84em; padding: 0; background: none; } }
 blockquote { --tone: var(--sky); display: flex; gap: .85rem; margin: 1.5rem 0; padding: 1rem 1.2rem; border-radius: 8px; background: color-mix(in srgb, var(--tone) 15%, var(--bg)); border: 1px solid color-mix(in srgb, var(--tone) 45%, var(--bg)); }
 blockquote.warning { --tone: var(--marigold); } blockquote.tip { --tone: var(--grass); }
 blockquote > .icon { width: 1.4rem; height: 1.4rem; margin-top: .12rem; color: color-mix(in srgb, var(--tone) 60%, var(--ink)); }
