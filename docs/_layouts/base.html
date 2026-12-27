@@ -8,8 +8,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d8452e' d='M5 2h22v28l-11-8-11 8z'/%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preload" href="{{ '/assets/fonts/atkinson-next.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-<script defer src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<style>
+{% include style.css %}
+</style>
 </head>
 <body data-icons="{{ '/assets/icons.svg' | relative_url }}">
 <a class="skip" href="#content">Skip to content</a>
@@ -40,5 +41,8 @@
   <form method="dialog"><label for="q">{% include icon.html name="search" %}<span class="vh">Search the docs</span></label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search pages, tables and fields"><button class="tool" aria-label="Close">{% include icon.html name="x" %}</button></form>
   <ul id="results"></ul>
 </dialog>
+<script>
+{% include site.js %}
+</script>
 </body>
 </html>
