@@ -12,6 +12,9 @@ building a new server, and a patch for your own copy of the game, to restore the
 **There is nothing to play or download yet.** We are working out what the game
 expects from its server.
 
+We also document everything we learn about the game, so other restoration
+projects can use it. [You can help]({{ '/contributing.html' | relative_url }}).
+
 ## Milestones
 
 <ol class="milestones">
@@ -30,7 +33,8 @@ The [asset service notes]({{ '/asset-service.html' | relative_url }}) describe h
 
 ## How it will work
 
-- **Server:** Cloudflare Workers, with our own code.
+- **Server:** our own code, which you will be able to host on Cloudflare Workers or a
+  VPS. See the [self-hosting plan]({{ '/self-hosting.html' | relative_url }}).
 - **Client:** a patch applied to a copy of the game you already have, installed as
   a separate app beside the original.
 

@@ -4,6 +4,9 @@
 - name: Arena works
   state: Planned
   text: Accounts, cloud saves, matchmaking, leagues and seasons. Bots fill in while there are few players.
+- name: Self-hosted release
+  state: Planned
+  text: Run the server on Cloudflare or a VPS, change its rules with settings, and use admin tools.
 - name: Events return
   state: Planned
   text: A new event schedule, event leaderboards and shared boss fights.
