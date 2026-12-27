@@ -1,23 +1,16 @@
 ---
-title: Game data
-description: The format of the game's balance files and the tables inside them.
+title: Tables
+description: Every table in the game's two balance files, with row counts.
 ---
 
-# Game data
+# Tables
 
 The game keeps almost all of its rules in two downloadable files: birds, pigs,
 items, battles, shops and events. The names and row counts below were read from the last
 copies the original server sent to version 3.0.1.
 
-## File format
-
-- The file is gzip-compressed.
-- Inside is one [Protocol Buffers](https://protobuf.dev/) message.
-- Field 1 repeats once per table. In each entry, field 1 is the full type name and
-  field 2 holds the rows.
-- Field 2 of the outer message was `0001` in both files. Its meaning is not
-  confirmed.
-- Dates are Unix timestamps in seconds.
+Select a table to see its fields. The [file format]({{ '/file-format.html' | relative_url }}) page
+explains how to read and write them.
 
 ## Main balance file
 
@@ -26,57 +19,57 @@ copies the original server sent to version 3.0.1.
 
 | Table | Rows |
 | --- | ---: |
-| `Banner` | 3 |
-| `BannerItem` | 484 |
-| `BasicItem` | 322 |
-| `Battle` | 1852 |
-| `BattleHint` | 19 |
-| `BattleParticipantTable` | 1519 |
-| `Bird` | 47 |
-| `Boss` | 6 |
-| `BuyableShopOffer` | 391 |
-| `ChronicleCaveBattle` | 524 |
-| `ChronicleCaveBattleParticipantTable` | 1895 |
-| `ChronicleCaveFloor` | 26 |
-| `ChronicleCaveHotspot` | 312 |
-| `ClassItem` | 207 |
-| `ClassSkin` | 116 |
-| `ClientConfig` | 3 |
-| `CollectionGroup` | 15 |
-| `ConditionalInventory` | 19 |
-| `ConsumableItem` | 55 |
-| `CraftingItem` | 33 |
-| `CraftingRecipe` | 148 |
-| `CustomMessage` | 15 |
-| `DailyLoginGifts` | 71 |
-| `Enchanting` | 121 |
-| `Equipment` | 312 |
-| `EventItem` | 59 |
-| `ExperienceLevel` | 99 |
-| `ExperienceMastery` | 100 |
-| `ExperienceScaling` | 28 |
-| `GachaShopOffer` | 232 |
-| `GameConstants` | 99 |
-| `Hotspot` | 538 |
-| `Inventory` | 266 |
-| `LoadingHint` | 50 |
-| `LootTable` | 2044 |
-| `MasteryItem` | 47 |
-| `MiniCampaign` | 11 |
-| `Pig` | 506 |
-| `PigTypePowerLevel` | 40 |
-| `PowerLevel` | 100 |
-| `PremiumShopOffer` | 76 |
-| `PvPObjectives` | 111 |
-| `ResourceCostPerLevel` | 528 |
-| `SalesManager` | 214 |
-| `Score` | 1 |
-| `SetFusion` | 10 |
-| `Shop` | 56 |
-| `Skill` | 792 |
-| `SocialEnvironment` | 1 |
-| `SplashScreen` | 18 |
-| `ThirdPartyId` | 114 |
+| [`Banner`]({{ '/reference.html' | relative_url }}#BannerBalancingData) | 3 |
+| [`BannerItem`]({{ '/reference.html' | relative_url }}#BannerItemBalancingData) | 484 |
+| [`BasicItem`]({{ '/reference.html' | relative_url }}#BasicItemBalancingData) | 322 |
+| [`Battle`]({{ '/reference.html' | relative_url }}#BattleBalancingData) | 1852 |
+| [`BattleHint`]({{ '/reference.html' | relative_url }}#BattleHintBalancingData) | 19 |
+| [`BattleParticipantTable`]({{ '/reference.html' | relative_url }}#BattleParticipantTableBalancingData) | 1519 |
+| [`Bird`]({{ '/reference.html' | relative_url }}#BirdBalancingData) | 47 |
+| [`Boss`]({{ '/reference.html' | relative_url }}#BossBalancingData) | 6 |
+| [`BuyableShopOffer`]({{ '/reference.html' | relative_url }}#BuyableShopOfferBalancingData) | 391 |
+| [`ChronicleCaveBattle`]({{ '/reference.html' | relative_url }}#ChronicleCaveBattleBalancingData) | 524 |
+| [`ChronicleCaveBattleParticipantTable`]({{ '/reference.html' | relative_url }}#ChronicleCaveBattleParticipantTableBalancingData) | 1895 |
+| [`ChronicleCaveFloor`]({{ '/reference.html' | relative_url }}#ChronicleCaveFloorBalancingData) | 26 |
+| [`ChronicleCaveHotspot`]({{ '/reference.html' | relative_url }}#ChronicleCaveHotspotBalancingData) | 312 |
+| [`ClassItem`]({{ '/reference.html' | relative_url }}#ClassItemBalancingData) | 207 |
+| [`ClassSkin`]({{ '/reference.html' | relative_url }}#ClassSkinBalancingData) | 116 |
+| [`ClientConfig`]({{ '/reference.html' | relative_url }}#ClientConfigBalancingData) | 3 |
+| [`CollectionGroup`]({{ '/reference.html' | relative_url }}#CollectionGroupBalancingData) | 15 |
+| [`ConditionalInventory`]({{ '/reference.html' | relative_url }}#ConditionalInventoryBalancingData) | 19 |
+| [`ConsumableItem`]({{ '/reference.html' | relative_url }}#ConsumableItemBalancingData) | 55 |
+| [`CraftingItem`]({{ '/reference.html' | relative_url }}#CraftingItemBalancingData) | 33 |
+| [`CraftingRecipe`]({{ '/reference.html' | relative_url }}#CraftingRecipeBalancingData) | 148 |
+| [`CustomMessage`]({{ '/reference.html' | relative_url }}#CustomMessageBalancingData) | 15 |
+| [`DailyLoginGifts`]({{ '/reference.html' | relative_url }}#DailyLoginGiftsBalancingData) | 71 |
+| [`Enchanting`]({{ '/reference.html' | relative_url }}#EnchantingBalancingData) | 121 |
+| [`Equipment`]({{ '/reference.html' | relative_url }}#EquipmentBalancingData) | 312 |
+| [`EventItem`]({{ '/reference.html' | relative_url }}#EventItemBalancingData) | 59 |
+| [`ExperienceLevel`]({{ '/reference.html' | relative_url }}#ExperienceLevelBalancingData) | 99 |
+| [`ExperienceMastery`]({{ '/reference.html' | relative_url }}#ExperienceMasteryBalancingData) | 100 |
+| [`ExperienceScaling`]({{ '/reference.html' | relative_url }}#ExperienceScalingBalancingData) | 28 |
+| [`GachaShopOffer`]({{ '/reference.html' | relative_url }}#GachaShopOfferBalancingData) | 232 |
+| [`GameConstants`]({{ '/reference.html' | relative_url }}#GameConstantsBalancingData) | 99 |
+| [`Hotspot`]({{ '/reference.html' | relative_url }}#HotspotBalancingData) | 538 |
+| [`Inventory`]({{ '/reference.html' | relative_url }}#InventoryBalancingData) | 266 |
+| [`LoadingHint`]({{ '/reference.html' | relative_url }}#LoadingHintBalancingData) | 50 |
+| [`LootTable`]({{ '/reference.html' | relative_url }}#LootTableBalancingData) | 2044 |
+| [`MasteryItem`]({{ '/reference.html' | relative_url }}#MasteryItemBalancingData) | 47 |
+| [`MiniCampaign`]({{ '/reference.html' | relative_url }}#MiniCampaignBalancingData) | 11 |
+| [`Pig`]({{ '/reference.html' | relative_url }}#PigBalancingData) | 506 |
+| [`PigTypePowerLevel`]({{ '/reference.html' | relative_url }}#PigTypePowerLevelBalancingData) | 40 |
+| [`PowerLevel`]({{ '/reference.html' | relative_url }}#PowerLevelBalancingData) | 100 |
+| [`PremiumShopOffer`]({{ '/reference.html' | relative_url }}#PremiumShopOfferBalancingData) | 76 |
+| [`PvPObjectives`]({{ '/reference.html' | relative_url }}#PvPObjectivesBalancingData) | 111 |
+| [`ResourceCostPerLevel`]({{ '/reference.html' | relative_url }}#ResourceCostPerLevelBalancingData) | 528 |
+| [`SalesManager`]({{ '/reference.html' | relative_url }}#SalesManagerBalancingData) | 214 |
+| [`Score`]({{ '/reference.html' | relative_url }}#ScoreBalancingData) | 1 |
+| [`SetFusion`]({{ '/reference.html' | relative_url }}#SetFusionBalancingData) | 10 |
+| [`Shop`]({{ '/reference.html' | relative_url }}#ShopBalancingData) | 56 |
+| [`Skill`]({{ '/reference.html' | relative_url }}#SkillBalancingData) | 792 |
+| [`SocialEnvironment`]({{ '/reference.html' | relative_url }}#SocialEnvironmentBalancingData) | 1 |
+| [`SplashScreen`]({{ '/reference.html' | relative_url }}#SplashScreenBalancingData) | 18 |
+| [`ThirdPartyId`]({{ '/reference.html' | relative_url }}#ThirdPartyIdBalancingData) | 114 |
 
 ## Event file
 
@@ -85,10 +78,8 @@ copies the original server sent to version 3.0.1.
 
 | Table | Rows |
 | --- | ---: |
-| `BonusEvent` | 173 |
-| `Event` | 41 |
-| `EventManager` | 217 |
-| `EventPlacement` | 140 |
-| `PvPSeasonManager` | 29 |
-
-The meaning of the individual fields in each table is not documented here yet.
+| [`BonusEvent`]({{ '/reference.html' | relative_url }}#BonusEventBalancingData) | 173 |
+| [`Event`]({{ '/reference.html' | relative_url }}#EventBalancingData) | 41 |
+| [`EventManager`]({{ '/reference.html' | relative_url }}#EventManagerBalancingData) | 217 |
+| [`EventPlacement`]({{ '/reference.html' | relative_url }}#EventPlacementBalancingData) | 140 |
+| [`PvPSeasonManager`]({{ '/reference.html' | relative_url }}#PvPSeasonManagerBalancingData) | 29 |

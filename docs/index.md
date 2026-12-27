@@ -1,13 +1,7 @@
 ---
 title: Overview
+layout: home
 ---
-
-# Bringing Angry Birds Epic back online
-{:.no_toc}
-
-The Android game still runs, but arena and events are gone. This project is
-building a new server, and a patch for your own copy of the game, to restore them.
-{:.lead}
 
 **There is nothing to play or download yet.** We are working out what the game
 expects from its server.
@@ -15,7 +9,7 @@ expects from its server.
 We also document everything we learn about the game, so other restoration
 projects can use it. [You can help]({{ '/contributing.html' | relative_url }}).
 
-## Milestones
+## The road back
 
 <ol class="milestones">
 {% for m in site.data.milestones %}<li{% if m.state == "In progress" %} class="now"{% endif %}><div><h3>{{ m.name }} <span class="state">{{ m.state }}</span></h3><p>{{ m.text }}</p></div></li>
@@ -24,8 +18,10 @@ projects can use it. [You can help]({{ '/contributing.html' | relative_url }}).
 ## What we know so far
 
 - The arena code is still inside version 3.0.1 of the game.
-- The last scheduled arena season ended on 3 January 2021, so a new server has to
-  supply new dates.
+- The last arena season ended on 3 January 2021, and the game's own shutdown switch is
+  off. A new schedule may be enough to reopen the [arena]({{ '/arena.html' | relative_url }}).
+- Every serialized field in the game is listed in the
+  [type reference]({{ '/reference.html' | relative_url }}).
 - Arena appears to use other players' saved teams controlled by the game, not live
   battles.
 

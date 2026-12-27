@@ -35,7 +35,7 @@ the original rules, so changes are always a choice.
 | Shop | Prices and offers, using in-game currency only |
 | Friends | Friend battles, gifts, shared bosses, clans |
 
-The game downloads its [balance data and schedule]({{ '/game-data.html' | relative_url }})
+The game downloads its [balance tables and schedule]({{ '/game-data.html' | relative_url }})
 from its server, so many of these may need no change to the game itself. We still
 have to test which edited values it accepts.
 

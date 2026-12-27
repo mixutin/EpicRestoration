@@ -3,6 +3,8 @@ description: Restoring arena, events and cloud saves to a discontinued mobile RP
 url: https://mixutin.github.io
 baseurl: /EpicRestoration
 repo_url: https://github.com/mixutin/EpicRestoration
+# Working notes that have not been checked yet
+exclude: [research, milestone-1.md]
 defaults:
   - scope: { path: "" }
     values: { layout: default }

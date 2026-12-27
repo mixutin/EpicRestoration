@@ -1,0 +1,16 @@
+---
+layout: base
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <h1 id="hero-title">The arena is getting season 30</h1>
+    <p>Angry Birds Epic ran 29 arena seasons. Then the schedule ended and nobody added another. We're building a server that anyone can host, so it can.</p>
+  </div>
+  <div class="ropes" id="ropes">
+    {% for s in site.data.seasons %}{% assign m = forloop.index0 | modulo: 10 %}{% if m == 0 %}<div class="rope"><svg viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1Q50 27 100 1"/></svg>{% endif %}<button type="button" class="flag y{{ s.start | slice: 0, 4 }}" style="--i:{{ forloop.index0 }};--c:{{ m }};--w:{{ s.weeks }}" data-start="{{ s.start }}" data-end="{{ s.end }}" data-weeks="{{ s.weeks }}" aria-label="Season {{ s.n }}, {{ s.start }} to {{ s.end }}"><span>{{ s.n }}</span></button>{% if forloop.last %}<button type="button" class="flag next" style="--i:29;--c:9;--w:12" aria-label="Season 30, not scheduled yet"><span>30</span></button>{% endif %}{% if m == 9 or forloop.last %}</div>{% endif %}{% endfor %}
+  </div>
+  <p class="readout" id="readout" aria-live="polite">Each banner is a real season. Longer banners ran for more weeks. Pick one to see its dates.</p>
+</section>
+<main id="content" class="prose home-body">
+{{ content }}
+</main>

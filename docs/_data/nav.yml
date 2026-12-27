@@ -1,7 +1,17 @@
-- { title: Overview, url: / }
-- { title: Self-hosting, url: /self-hosting.html }
-- { title: Preservation, url: /preservation.html }
-- { title: Game data, url: /game-data.html }
-- { title: Schedule, url: /schedule.html }
-- { title: Asset service, url: /asset-service.html }
-- { title: Contribute, url: /contributing.html }
+- group: Project
+  items:
+    - { title: Overview, url: / }
+    - { title: Self-hosting, url: /self-hosting.html }
+    - { title: Contribute, url: /contributing.html }
+- group: How the game works
+  items:
+    - { title: Arena, url: /arena.html }
+    - { title: Server messages, url: /server-messages.html }
+    - { title: Asset service, url: /asset-service.html }
+- group: Data
+  items:
+    - { title: File format, url: /file-format.html }
+    - { title: Tables, url: /game-data.html }
+    - { title: Type reference, url: /reference.html }
+    - { title: Schedule, url: /schedule.html }
+    - { title: Preserved files, url: /preservation.html }

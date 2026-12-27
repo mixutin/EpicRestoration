@@ -1,0 +1,5971 @@
+{
+ "client": "3.0.27463.4821",
+ "types": {
+  "Chimera.Library.Components.Models.SerializedBalancingDataContainer": {
+   "f": {
+    "1": [
+     "AllBalancingData",
+     "Dictionary<string,byte[]>"
+    ],
+    "2": [
+     "Version",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BirdBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AssetId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "DefaultInventoryNameId",
+     "string"
+    ],
+    "5": [
+     "BaseHealth",
+     "int"
+    ],
+    "6": [
+     "BaseAttack",
+     "int"
+    ],
+    "7": [
+     "PerLevelHealth",
+     "int"
+    ],
+    "8": [
+     "PerLevelAttack",
+     "int"
+    ],
+    "9": [
+     "SizeType",
+     "enum:ABH.Shared.Generic.CharacterSizeType"
+    ],
+    "10": [
+     "RageSkillIdent",
+     "string"
+    ],
+    "11": [
+     "SortPriority",
+     "int"
+    ],
+    "12": [
+     "PvPRageSkillIdent",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BannerBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AssetId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "DefaultInventoryNameId",
+     "string"
+    ],
+    "5": [
+     "BaseHealth",
+     "int"
+    ],
+    "6": [
+     "PerLevelHealth",
+     "int"
+    ],
+    "7": [
+     "SizeType",
+     "enum:ABH.Shared.Generic.CharacterSizeType"
+    ],
+    "8": [
+     "SortPriority",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BossBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AssetId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "DefaultInventoryNameId",
+     "string"
+    ],
+    "5": [
+     "BaseHealth",
+     "int"
+    ],
+    "6": [
+     "BaseAttack",
+     "int"
+    ],
+    "7": [
+     "PerLevelHealth",
+     "int"
+    ],
+    "8": [
+     "PerLevelAttack",
+     "int"
+    ],
+    "9": [
+     "SkillNameIds",
+     "List<string>"
+    ],
+    "10": [
+     "SkillCombos",
+     "List<ABH.Shared.Models.Generic.AiCombo>"
+    ],
+    "11": [
+     "SizeType",
+     "enum:ABH.Shared.Generic.CharacterSizeType"
+    ],
+    "12": [
+     "Faction",
+     "enum:ABH.Shared.Generic.Faction"
+    ],
+    "13": [
+     "LootTableDefeatBonus",
+     "Dictionary<string,int>"
+    ],
+    "14": [
+     "SizeScale",
+     "float"
+    ],
+    "15": [
+     "PigStrength",
+     "int"
+    ],
+    "16": [
+     "PassiveSkillNameId",
+     "string"
+    ],
+    "17": [
+     "IgnoreDifficulty",
+     "bool"
+    ],
+    "18": [
+     "AttacksNeeded",
+     "int"
+    ],
+    "19": [
+     "RewardForKillingBlow",
+     "Dictionary<string,int>"
+    ],
+    "20": [
+     "KillRewardForAll",
+     "Dictionary<string,int>"
+    ],
+    "21": [
+     "ReduceScorePercentageOnBosswin",
+     "int"
+    ],
+    "22": [
+     "DurationOfCampDestruction",
+     "int"
+    ],
+    "23": [
+     "TimeToReachCamp",
+     "int"
+    ],
+    "24": [
+     "TimeToReactivate",
+     "int"
+    ],
+    "25": [
+     "CollectionGroupId",
+     "string"
+    ],
+    "26": [
+     "DefeatedLabelLocaId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.PigBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AssetId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "DefaultInventoryNameId",
+     "string"
+    ],
+    "5": [
+     "BaseHealth",
+     "int"
+    ],
+    "6": [
+     "BaseAttack",
+     "int"
+    ],
+    "7": [
+     "PerLevelHealth",
+     "int"
+    ],
+    "8": [
+     "PerLevelAttack",
+     "int"
+    ],
+    "9": [
+     "SkillNameIds",
+     "List<string>"
+    ],
+    "10": [
+     "SkillCombos",
+     "List<ABH.Shared.Models.Generic.AiCombo>"
+    ],
+    "11": [
+     "SizeType",
+     "enum:ABH.Shared.Generic.CharacterSizeType"
+    ],
+    "12": [
+     "Faction",
+     "enum:ABH.Shared.Generic.Faction"
+    ],
+    "13": [
+     "LootTableDefeatBonus",
+     "Dictionary<string,int>"
+    ],
+    "14": [
+     "SizeScale",
+     "float"
+    ],
+    "15": [
+     "PigStrength",
+     "int"
+    ],
+    "16": [
+     "PassiveSkillNameId",
+     "string"
+    ],
+    "17": [
+     "IgnoreDifficulty",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BattleBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "BaseLevel",
+     "int"
+    ],
+    "3": [
+     "BattleParticipantsIds",
+     "List<string>"
+    ],
+    "4": [
+     "LootTableWheel",
+     "Dictionary<string,int>"
+    ],
+    "5": [
+     "LootTableAdditional",
+     "Dictionary<string,int>"
+    ],
+    "6": [
+     "StrengthPoints",
+     "int"
+    ],
+    "7": [
+     "BattleRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "8": [
+     "LootTableLost",
+     "Dictionary<string,int>"
+    ],
+    "9": [
+     "BackgroundAssetId",
+     "string"
+    ],
+    "10": [
+     "UsableFriendBirdsCount",
+     "int"
+    ],
+    "11": [
+     "SoundAssetId",
+     "string"
+    ],
+    "12": [
+     "ScoringStrategy",
+     "enum:ABH.Shared.Generic.ScoringStrategy"
+    ],
+    "13": [
+     "BonusPoints",
+     "int"
+    ],
+    "14": [
+     "EnvironmentalEffects",
+     "Dictionary<enum:ABH.Shared.Generic.Faction,string>"
+    ],
+    "15": [
+     "EnvironmentalStartWave",
+     "int"
+    ],
+    "16": [
+     "MaxBirdsInBattle",
+     "int"
+    ],
+    "17": [
+     "AdditionalAttackInPercent",
+     "float"
+    ],
+    "18": [
+     "AdditionalHealthInPercent",
+     "float"
+    ],
+    "19": [
+     "LootTableWheelAfterWave",
+     "Dictionary<int,string>"
+    ],
+    "20": [
+     "Force_Character",
+     "string"
+    ],
+    "21": [
+     "PowerLevelThresholdLow",
+     "float"
+    ],
+    "22": [
+     "PowerLevelThresholdHigh",
+     "float"
+    ],
+    "23": [
+     "ApplyPowerLevelBalancing",
+     "bool"
+    ],
+    "24": [
+     "Difficulty",
+     "int"
+    ],
+    "25": [
+     "BonusLoot",
+     "Dictionary<string,int>"
+    ],
+    "26": [
+     "BattleType",
+     "string"
+    ],
+    "27": [
+     "PowerlevelModifier",
+     "float"
+    ]
+   },
+   "sub": {
+    "90": "ABH.Shared.BalancingData.ChronicleCaveBattleBalancingData"
+   }
+  },
+  "ABH.Shared.BalancingData.BattleParticipantTableBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Type",
+     "enum:ABH.Shared.Generic.BattleParticipantTableType"
+    ],
+    "3": [
+     "VictoryCondition",
+     "ABH.Shared.Models.Generic.VictoryCondition"
+    ],
+    "4": [
+     "BattleParticipants",
+     "List<ABH.Shared.Models.Generic.BattleParticipantTableEntry>"
+    ]
+   },
+   "sub": {
+    "90": "ABH.Shared.BalancingData.ChronicleCaveBattleParticipantTableBalancingData"
+   }
+  },
+  "ABH.Shared.BalancingData.SplashScreenBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "StartTimestamp",
+     "uint"
+    ],
+    "3": [
+     "EndTimestamp",
+     "uint"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.SetFusionBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ChanceWith3Different",
+     "float"
+    ],
+    "3": [
+     "ChanceWith2SameOn2",
+     "float"
+    ],
+    "4": [
+     "ChanceWith2SameOn1",
+     "float"
+    ],
+    "5": [
+     "ChanceWith3Same",
+     "float"
+    ],
+    "6": [
+     "BannerChanceWith3Same",
+     "float"
+    ],
+    "7": [
+     "BannerChanceWith2SameOn2",
+     "float"
+    ],
+    "8": [
+     "BuyRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "9": [
+     "RerollcostBase",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "10": [
+     "RerollcostIncrease",
+     "float"
+    ],
+    "11": [
+     "RerollcostMax",
+     "float"
+    ],
+    "12": [
+     "AncientChance",
+     "float"
+    ],
+    "13": [
+     "AncientChanceRerollIncrease",
+     "float"
+    ],
+    "14": [
+     "AncientChanceRerollMax",
+     "float"
+    ],
+    "15": [
+     "AncientItemEnchLevel",
+     "int"
+    ],
+    "16": [
+     "IncreaseAncientChancePerAncientItem",
+     "float"
+    ],
+    "17": [
+     "BannerFusionBuyRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "18": [
+     "RerollBannerCostBase",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "19": [
+     "RerollBannerCostIncrease",
+     "float"
+    ],
+    "20": [
+     "RerollBannerCostMax",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ExperienceMasteryBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Experience",
+     "int"
+    ],
+    "3": [
+     "OldExperience",
+     "int"
+    ],
+    "4": [
+     "AncientExperience",
+     "int"
+    ],
+    "5": [
+     "StatBonus",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ClassSkinBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "OriginalClass",
+     "string"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "BonusHp",
+     "float"
+    ],
+    "7": [
+     "BonusDamage",
+     "float"
+    ],
+    "8": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "9": [
+     "ShowPreview",
+     "bool"
+    ],
+    "10": [
+     "UseInPvPFallback",
+     "bool"
+    ],
+    "11": [
+     "PassiveSkillNameId",
+     "string"
+    ],
+    "12": [
+     "PartOfSaleBundles",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ExperienceScalingBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Difference",
+     "float"
+    ],
+    "3": [
+     "XpModifier",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BattleHintBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "LocaId",
+     "string"
+    ],
+    "3": [
+     "TopIconId",
+     "string"
+    ],
+    "4": [
+     "TopAtlasId",
+     "string"
+    ],
+    "5": [
+     "BottomIconId",
+     "string"
+    ],
+    "6": [
+     "BottomAtlasId",
+     "string"
+    ],
+    "7": [
+     "RecommendedClasses",
+     "Dictionary<string,int>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.PigTypePowerLevelBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "PowerLevelWeight",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.PowerLevelBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AttackModifier",
+     "float"
+    ],
+    "3": [
+     "HealthModifier",
+     "float"
+    ],
+    "4": [
+     "PowerBaseWeight",
+     "float"
+    ],
+    "5": [
+     "ExpectedPlayerPowerlevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.CollectionGroupBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "LocaBaseId",
+     "string"
+    ],
+    "3": [
+     "Reward",
+     "Dictionary<string,int>"
+    ],
+    "4": [
+     "FallbackReward",
+     "Dictionary<string,int>"
+    ],
+    "5": [
+     "RewardAssetBaseId",
+     "string"
+    ],
+    "6": [
+     "FallbackRewardAssetBaseId",
+     "string"
+    ],
+    "7": [
+     "RewardLocaId",
+     "string"
+    ],
+    "8": [
+     "FallbackRewardLocaId",
+     "string"
+    ],
+    "9": [
+     "ComponentRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "10": [
+     "ComponentFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "11": [
+     "FallbackRewardRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "12": [
+     "EasyBattleFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "13": [
+     "MediumBattleFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "14": [
+     "HardBattleFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "15": [
+     "HardBattleSecondaryFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "16": [
+     "MediumBattleSecondaryFallbackLoot",
+     "Dictionary<string,int>"
+    ],
+    "17": [
+     "EasyBattleSecondaryFallbackLoot",
+     "Dictionary<string,int>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.DailyLoginGiftsBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Day1",
+     "Dictionary<string,int>"
+    ],
+    "3": [
+     "Day2",
+     "Dictionary<string,int>"
+    ],
+    "4": [
+     "Day3",
+     "Dictionary<string,int>"
+    ],
+    "5": [
+     "Day4",
+     "Dictionary<string,int>"
+    ],
+    "6": [
+     "Day5",
+     "Dictionary<string,int>"
+    ],
+    "7": [
+     "Day6",
+     "Dictionary<string,int>"
+    ],
+    "8": [
+     "Day7",
+     "Dictionary<string,int>"
+    ],
+    "9": [
+     "Day8",
+     "Dictionary<string,int>"
+    ],
+    "10": [
+     "Day9",
+     "Dictionary<string,int>"
+    ],
+    "11": [
+     "Day10",
+     "Dictionary<string,int>"
+    ],
+    "12": [
+     "Day11",
+     "Dictionary<string,int>"
+    ],
+    "13": [
+     "Day12",
+     "Dictionary<string,int>"
+    ],
+    "14": [
+     "Day13",
+     "Dictionary<string,int>"
+    ],
+    "15": [
+     "Day14",
+     "Dictionary<string,int>"
+    ],
+    "16": [
+     "Day15",
+     "Dictionary<string,int>"
+    ],
+    "17": [
+     "Day16",
+     "Dictionary<string,int>"
+    ],
+    "18": [
+     "Day17",
+     "Dictionary<string,int>"
+    ],
+    "19": [
+     "Day18",
+     "Dictionary<string,int>"
+    ],
+    "20": [
+     "Day19",
+     "Dictionary<string,int>"
+    ],
+    "21": [
+     "Day20",
+     "Dictionary<string,int>"
+    ],
+    "22": [
+     "Day21",
+     "Dictionary<string,int>"
+    ],
+    "23": [
+     "Day22",
+     "Dictionary<string,int>"
+    ],
+    "24": [
+     "Day23",
+     "Dictionary<string,int>"
+    ],
+    "25": [
+     "Day24",
+     "Dictionary<string,int>"
+    ],
+    "26": [
+     "Day25",
+     "Dictionary<string,int>"
+    ],
+    "27": [
+     "Day26",
+     "Dictionary<string,int>"
+    ],
+    "28": [
+     "Day27",
+     "Dictionary<string,int>"
+    ],
+    "29": [
+     "Day28",
+     "Dictionary<string,int>"
+    ],
+    "30": [
+     "Day29",
+     "Dictionary<string,int>"
+    ],
+    "31": [
+     "Day30",
+     "Dictionary<string,int>"
+    ],
+    "32": [
+     "Day31",
+     "Dictionary<string,int>"
+    ],
+    "33": [
+     "HighLightDays",
+     "List<int>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.MiniCampaignBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "3": [
+     "HotspotIds",
+     "List<string>"
+    ],
+    "5": [
+     "PortalEventNodeId",
+     "string"
+    ],
+    "6": [
+     "LocaBaseId",
+     "string"
+    ],
+    "7": [
+     "CollectionGroupId",
+     "string"
+    ],
+    "8": [
+     "ProgressSummand",
+     "int"
+    ],
+    "9": [
+     "MusicTitle",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ChronicleCaveFloorBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "TemplateId",
+     "int"
+    ],
+    "3": [
+     "BackgroundId",
+     "string"
+    ],
+    "4": [
+     "ChronicleCaveHotspotIds",
+     "List<string>"
+    ],
+    "5": [
+     "FirstChronicleCaveHotspotId",
+     "string"
+    ],
+    "6": [
+     "LastChronicleCaveHotspotId",
+     "string"
+    ],
+    "7": [
+     "BossNameId",
+     "string"
+    ],
+    "8": [
+     "EnvironmentalEffects",
+     "Dictionary<enum:ABH.Shared.Generic.Faction,string>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ClientConfigBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "BundleId",
+     "string"
+    ],
+    "3": [
+     "AppleAppId",
+     "long"
+    ],
+    "4": [
+     "GooglePlayStorePublicKey",
+     "string"
+    ],
+    "5": [
+     "GoogleAppId",
+     "string"
+    ],
+    "6": [
+     "Wp8AppId",
+     "string"
+    ],
+    "7": [
+     "SoundtrackURL",
+     "string"
+    ],
+    "8": [
+     "ABTestingGroup",
+     "string"
+    ],
+    "9": [
+     "UseAutoBattle",
+     "bool"
+    ],
+    "11": [
+     "FacebookFriendsPerRequest",
+     "int"
+    ],
+    "12": [
+     "UseSkynestTimingService",
+     "bool"
+    ],
+    "13": [
+     "ApplyMinusBillionFix",
+     "bool"
+    ],
+    "14": [
+     "TimeZonePersistCooldownInSec",
+     "int"
+    ],
+    "15": [
+     "PvPEquipmentLevelDeltaCap",
+     "int"
+    ],
+    "16": [
+     "EnableProfileMerging",
+     "bool"
+    ],
+    "17": [
+     "EnableSingleBirdRevive",
+     "bool"
+    ],
+    "18": [
+     "IntroVideoSkippable",
+     "bool"
+    ],
+    "19": [
+     "ShowInterstitialRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "20": [
+     "UseChimeraLeaderboards",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.HotspotBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Type",
+     "enum:ABH.Shared.Generic.HotspotType"
+    ],
+    "3": [
+     "BattleId",
+     "List<string>"
+    ],
+    "4": [
+     "HotspotContents",
+     "Dictionary<string,int>"
+    ],
+    "5": [
+     "ZoneLocaIdent",
+     "string"
+    ],
+    "6": [
+     "ZoneStageIndex",
+     "int"
+    ],
+    "7": [
+     "EnterRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "8": [
+     "CooldownInSeconds",
+     "uint"
+    ],
+    "9": [
+     "VisibleRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "10": [
+     "IsSpawnEventPossible",
+     "bool"
+    ],
+    "11": [
+     "ProgressId",
+     "int"
+    ],
+    "12": [
+     "OrderId",
+     "int"
+    ],
+    "13": [
+     "IsSpawnGoldenPigPossible",
+     "bool"
+    ],
+    "14": [
+     "UseProgressIndicator",
+     "bool"
+    ],
+    "15": [
+     "AutoSpawnBirds",
+     "bool"
+    ],
+    "16": [
+     "CountForStars",
+     "bool"
+    ],
+    "17": [
+     "MaxLevel",
+     "int"
+    ]
+   },
+   "sub": {
+    "90": "ABH.Shared.BalancingData.ChronicleCaveHotspotBalancingData"
+   }
+  },
+  "ABH.Shared.BalancingData.ChronicleCaveHotspotBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.HotspotBalancingData",
+   "baseTag": 90
+  },
+  "ABH.Shared.BalancingData.ChronicleCaveBattleBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.BattleBalancingData",
+   "baseTag": 90
+  },
+  "ABH.Shared.BalancingData.ChronicleCaveBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ChronicleCaveBattleParticipantTableBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.BattleParticipantTableBalancingData",
+   "baseTag": 90
+  },
+  "ABH.Shared.BalancingData.ConditionalInventoryBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "DropRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "3": [
+     "Content",
+     "Dictionary<string,int>"
+    ],
+    "4": [
+     "InitializingLevel",
+     "int"
+    ],
+    "5": [
+     "Trigger",
+     "enum:ABH.Shared.Generic.ConditionalLootTableDropTrigger"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.CustomMessageBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "NPCNameId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "LootTableReward",
+     "Dictionary<string,int>"
+    ],
+    "5": [
+     "ButtonAtlasId",
+     "string"
+    ],
+    "6": [
+     "ButtonSpriteNameId",
+     "string"
+    ],
+    "7": [
+     "URLToOpen",
+     "string"
+    ],
+    "8": [
+     "AddMessageRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BannerItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "SkillNameIds",
+     "List<string>"
+    ],
+    "7": [
+     "ColorVector",
+     "List<float>"
+    ],
+    "8": [
+     "ScrapLoot",
+     "Dictionary<string,int>"
+    ],
+    "9": [
+     "BaseStat",
+     "int"
+    ],
+    "10": [
+     "StatPerLevelInPercent",
+     "float"
+    ],
+    "11": [
+     "StatPerQualityBase",
+     "List<int>"
+    ],
+    "12": [
+     "StatPerQualityPercent",
+     "List<int>"
+    ],
+    "13": [
+     "CorrespondingSetItem",
+     "string"
+    ],
+    "14": [
+     "UnlockableSetSkillNameId",
+     "string"
+    ],
+    "15": [
+     "FlagAsNew",
+     "bool"
+    ],
+    "16": [
+     "Mainsource",
+     "enum:ABH.Shared.Generic.EquipmentSource"
+    ],
+    "17": [
+     "HideInPreview",
+     "bool"
+    ],
+    "18": [
+     "Stars",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.EventItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "EventParameters",
+     "List<string>"
+    ],
+    "7": [
+     "SpawnCategories",
+     "List<string>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.MasteryItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "AssociatedBird",
+     "string"
+    ],
+    "7": [
+     "AssociatedClass",
+     "string"
+    ],
+    "8": [
+     "SetAsNewInShop",
+     "string"
+    ],
+    "9": [
+     "MasteryPointsForRankUp",
+     "List<int>"
+    ],
+    "10": [
+     "FallbackLootTable",
+     "Dictionary<string,int>"
+    ],
+    "11": [
+     "FallbackLootTableDailyLogin",
+     "Dictionary<string,int>"
+    ],
+    "12": [
+     "MasteryPointsForRankUpOld",
+     "List<int>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.Loca.LocaBalancingDataBase": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "TranslatedText",
+     "string"
+    ]
+   },
+   "sub": {
+    "91": "ABH.Shared.BalancingData.Loca.GermanLocaBalancingData",
+    "92": "ABH.Shared.BalancingData.Loca.EnglishLocaBalancingData",
+    "93": "ABH.Shared.BalancingData.Loca.Chinese__Simplified_LocaBalancingData",
+    "94": "ABH.Shared.BalancingData.Loca.Chinese__Traditional_LocaBalancingData"
+   }
+  },
+  "ABH.Shared.BalancingData.Loca.Chinese__Simplified_LocaBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.Loca.LocaBalancingDataBase",
+   "baseTag": 93
+  },
+  "ABH.Shared.BalancingData.Loca.Chinese__Traditional_LocaBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.Loca.LocaBalancingDataBase",
+   "baseTag": 94
+  },
+  "ABH.Shared.BalancingData.Loca.GermanLocaBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.Loca.LocaBalancingDataBase",
+   "baseTag": 91
+  },
+  "ABH.Shared.BalancingData.Loca.EnglishLocaBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.Loca.LocaBalancingDataBase",
+   "baseTag": 92
+  },
+  "ABH.Shared.BalancingData.PvPObjectivesBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Requirement",
+     "enum:ABH.Shared.Generic.ObjectivesRequirement"
+    ],
+    "3": [
+     "LocaIdent",
+     "string"
+    ],
+    "4": [
+     "Requirementvalue",
+     "string"
+    ],
+    "5": [
+     "Requirementvalue2",
+     "string"
+    ],
+    "6": [
+     "Amount",
+     "int"
+    ],
+    "7": [
+     "Difficulty",
+     "string"
+    ],
+    "8": [
+     "AssetIconID",
+     "string"
+    ],
+    "9": [
+     "DailyGroupId",
+     "int"
+    ],
+    "10": [
+     "Reward",
+     "int"
+    ],
+    "11": [
+     "Playerlevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.EnchantingBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "StatsBoost",
+     "float"
+    ],
+    "3": [
+     "Stars0Allowed",
+     "bool"
+    ],
+    "4": [
+     "Stars1Allowed",
+     "bool"
+    ],
+    "5": [
+     "Stars2Allowed",
+     "bool"
+    ],
+    "6": [
+     "Stars3Allowed",
+     "bool"
+    ],
+    "7": [
+     "SetAllowed",
+     "bool"
+    ],
+    "8": [
+     "BuyRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "9": [
+     "ResourceCosts",
+     "float"
+    ],
+    "10": [
+     "Lvl1ResPoints",
+     "float"
+    ],
+    "11": [
+     "Lvl2ResPoints",
+     "float"
+    ],
+    "12": [
+     "Lvl3ResPoints",
+     "float"
+    ],
+    "13": [
+     "ScrappingBonus",
+     "float"
+    ],
+    "14": [
+     "BuyRequirementsSet",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "15": [
+     "SkipCostRequirement",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "16": [
+     "EnchantmentLevel",
+     "int"
+    ],
+    "17": [
+     "Levelrange",
+     "int"
+    ],
+    "18": [
+     "BoosterResPoints",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BasicShopOfferBalancingData": {
+   "f": {
+    "1": [
+     "Level",
+     "int"
+    ],
+    "2": [
+     "OfferContents",
+     "Dictionary<string,int>"
+    ],
+    "3": [
+     "SortPriority",
+     "int"
+    ],
+    "4": [
+     "SlotId",
+     "int"
+    ],
+    "5": [
+     "Category",
+     "string"
+    ],
+    "6": [
+     "NameId",
+     "string"
+    ],
+    "7": [
+     "AssetId",
+     "string"
+    ],
+    "8": [
+     "LocaId",
+     "string"
+    ],
+    "9": [
+     "DiscountValue",
+     "int"
+    ],
+    "10": [
+     "DiscountRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "11": [
+     "DiscountStartDate",
+     "int"
+    ],
+    "12": [
+     "DiscountEndDate",
+     "int"
+    ],
+    "13": [
+     "DiscountDuration",
+     "int"
+    ],
+    "14": [
+     "UniqueOffer",
+     "bool"
+    ],
+    "15": [
+     "AtlasNameId",
+     "string"
+    ],
+    "16": [
+     "SpecialOfferBackgroundColor",
+     "List<float>"
+    ],
+    "17": [
+     "SpecialOfferLabelColor",
+     "List<float>"
+    ],
+    "18": [
+     "SpecialOfferLocaId",
+     "string"
+    ],
+    "19": [
+     "DisplayAsLarge",
+     "bool"
+    ],
+    "20": [
+     "ShowDiscountPopup",
+     "bool"
+    ],
+    "21": [
+     "PopupLoca",
+     "string"
+    ],
+    "22": [
+     "PopupIconId",
+     "string"
+    ],
+    "23": [
+     "PopupAtlasId",
+     "string"
+    ],
+    "24": [
+     "DiscountCooldown",
+     "int"
+    ],
+    "25": [
+     "Duration",
+     "int"
+    ],
+    "26": [
+     "StartDate",
+     "int"
+    ],
+    "27": [
+     "EndDate",
+     "int"
+    ],
+    "28": [
+     "BuyRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "29": [
+     "ShowRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "30": [
+     "SpecialOfferPrio",
+     "int"
+    ],
+    "31": [
+     "SpeechBubbleLoca",
+     "string"
+    ],
+    "32": [
+     "AlwaysShowSpeechBubble",
+     "bool"
+    ],
+    "33": [
+     "HideUnlessOnSale",
+     "bool"
+    ]
+   },
+   "sub": {
+    "50": "ABH.Shared.BalancingData.BuyableShopOfferBalancingData",
+    "70": "ABH.Shared.BalancingData.PremiumShopOfferBalancingData",
+    "90": "ABH.Shared.BalancingData.GachaShopOfferBalancingData"
+   }
+  },
+  "ABH.Shared.BalancingData.GachaShopOfferBalancingData": {
+   "f": {},
+   "base": "ABH.Shared.BalancingData.BasicShopOfferBalancingData",
+   "baseTag": 90
+  },
+  "ABH.Shared.BalancingData.PremiumShopOfferBalancingData": {
+   "f": {
+    "71": [
+     "DiscountPriceIdent",
+     "string"
+    ],
+    "72": [
+     "Sticky",
+     "bool"
+    ],
+    "73": [
+     "StickyCooldown",
+     "float"
+    ],
+    "74": [
+     "DollarPrice",
+     "float"
+    ],
+    "75": [
+     "PrefabId",
+     "string"
+    ],
+    "76": [
+     "PrefabMiniId",
+     "string"
+    ],
+    "77": [
+     "ResultChestId",
+     "string"
+    ],
+    "78": [
+     "BannerLoca",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.BalancingData.BasicShopOfferBalancingData",
+   "baseTag": 70
+  },
+  "ABH.Shared.BalancingData.SalesManagerBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ContentType",
+     "enum:ABH.Shared.Generic.SaleContentType"
+    ],
+    "3": [
+     "SaleType",
+     "enum:ABH.Shared.Generic.SaleAvailabilityType"
+    ],
+    "4": [
+     "SaleDetails",
+     "List<ABH.Shared.Models.Generic.SaleItemDetails>"
+    ],
+    "5": [
+     "Grouping",
+     "enum:ABH.Shared.Generic.SaleItemGrouping"
+    ],
+    "6": [
+     "StartTime",
+     "uint"
+    ],
+    "7": [
+     "EndTime",
+     "uint"
+    ],
+    "8": [
+     "Requirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "9": [
+     "Duration",
+     "int"
+    ],
+    "10": [
+     "SortPriority",
+     "int"
+    ],
+    "11": [
+     "PopupIconId",
+     "string"
+    ],
+    "12": [
+     "PopupAtlasId",
+     "string"
+    ],
+    "13": [
+     "LocaBaseId",
+     "string"
+    ],
+    "14": [
+     "OfferLabelColor",
+     "List<float>"
+    ],
+    "15": [
+     "OfferBackgroundColor",
+     "List<float>"
+    ],
+    "16": [
+     "CheckoutCategory",
+     "string"
+    ],
+    "17": [
+     "Cooldown",
+     "int"
+    ],
+    "18": [
+     "ShowContentsInPopup",
+     "bool"
+    ],
+    "19": [
+     "PriorityInQueue",
+     "int"
+    ],
+    "20": [
+     "RecheckRequirements",
+     "bool"
+    ],
+    "21": [
+     "PrefabId",
+     "string"
+    ],
+    "22": [
+     "Unique",
+     "bool"
+    ],
+    "23": [
+     "Infinite",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.GameConstantsBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "StringValue",
+     "string"
+    ],
+    "3": [
+     "FloatValue",
+     "float"
+    ],
+    "4": [
+     "RequirementValue",
+     "ABH.Shared.Models.Generic.Requirement"
+    ],
+    "5": [
+     "FloatlistValue",
+     "List<float>"
+    ],
+    "6": [
+     "BoolValue",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.DTOs.BaseRequestDto": {
+   "f": {
+    "90": [
+     "v",
+     "string"
+    ],
+    "92": [
+     "Signature",
+     "string"
+    ],
+    "93": [
+     "ClientVersion",
+     "string"
+    ],
+    "94": [
+     "PlatformName",
+     "string"
+    ]
+   },
+   "sub": {
+    "100": "ABH.Shared.DTOs.GetBossDefeatLogRequestDto",
+    "101": "ABH.Shared.DTOs.AddEventScoreRequestDto",
+    "102": "ABH.Shared.DTOs.TrackBossDefeatRequestDto",
+    "103": "ABH.Shared.DTOs.AddPvpScoreRequestDto",
+    "106": "ABH.Shared.DTOs.GetLeaderboardRequestDto",
+    "108": "ABH.Shared.DTOs.AuthRequestDto"
+   }
+  },
+  "ABH.Shared.DTOs.AddEventScoreRequestDto": {
+   "f": {
+    "1": [
+     "EventId",
+     "string"
+    ],
+    "2": [
+     "Score",
+     "int"
+    ],
+    "3": [
+     "MatchMakingScore",
+     "int"
+    ],
+    "4": [
+     "GameplayEventType",
+     "enum:ABH.Shared.Generic.GameplayEventType"
+    ],
+    "5": [
+     "ScoreType",
+     "enum:ABH.Shared.Generic.ScoreSourceType"
+    ],
+    "6": [
+     "LuckyCoins",
+     "int"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 101
+  },
+  "ABH.Shared.DTOs.BaseResponseDto": {
+   "f": {
+    "93": [
+     "ServerTimeUtc",
+     "uint"
+    ],
+    "94": [
+     "ClientIp",
+     "string"
+    ],
+    "200": [
+     "Result",
+     "enum:ABH.Shared.Generic.RESTResultEnum"
+    ]
+   },
+   "sub": {
+    "81": "ABH.Shared.DTOs.HelloResponse",
+    "100": "ABH.Shared.DTOs.GetBossDefeatLogResponseDto",
+    "101": "ABH.Shared.DTOs.AddEventScoreResponseDto",
+    "102": "ABH.Shared.DTOs.TrackBossDefeatResponseDto",
+    "103": "ABH.Shared.DTOs.AddPvpScoreResponseDto",
+    "106": "ABH.Shared.DTOs.GetLeaderboardResponseDto",
+    "108": "ABH.Shared.DTOs.AuthResponseDto"
+   }
+  },
+  "ABH.Shared.DTOs.AddEventScoreResponseDto": {
+   "f": {
+    "1": [
+     "Leaderboard",
+     "Dictionary<string,bool>"
+    ],
+    "2": [
+     "LeaderboardId",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 101
+  },
+  "ABH.Shared.DTOs.AddPvpScoreRequestDto": {
+   "f": {
+    "1": [
+     "EventId",
+     "string"
+    ],
+    "2": [
+     "Score",
+     "int"
+    ],
+    "3": [
+     "MatchMakingScore",
+     "int"
+    ],
+    "4": [
+     "League",
+     "enum:ABH.Shared.Generic.PvpLeague"
+    ],
+    "5": [
+     "ScoreType",
+     "enum:ABH.Shared.Generic.ScoreSourceType"
+    ],
+    "6": [
+     "LuckyCoins",
+     "int"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 103
+  },
+  "ABH.Shared.DTOs.AddPvpScoreResponseDto": {
+   "f": {
+    "1": [
+     "Leaderboard",
+     "Dictionary<string,bool>"
+    ],
+    "2": [
+     "LeaderboardId",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 103
+  },
+  "ABH.Shared.DTOs.AuthRequestDto": {
+   "f": {},
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 108
+  },
+  "ABH.Shared.DTOs.AuthResponseDto": {
+   "f": {
+    "90": [
+     "PlayerToken",
+     "string"
+    ],
+    "91": [
+     "UnencryptedRovioId",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 108
+  },
+  "ABH.Shared.DTOs.GetBossDefeatLogRequestDto": {
+   "f": {
+    "1": [
+     "EventLeaderboardId",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 100
+  },
+  "ABH.Shared.DTOs.GetBossDefeatLogResponseDto": {
+   "f": {
+    "1": [
+     "BossDefeatLog",
+     "List<KeyValuePair<string,uint>>"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 100
+  },
+  "ABH.Shared.DTOs.GetLeaderboardRequestDto": {
+   "f": {
+    "1": [
+     "LeaderboardId",
+     "string"
+    ]
+   },
+   "sub": {
+    "1000": "ABH.Shared.DTOs.GetEventLeaderboardRequestDto",
+    "1001": "ABH.Shared.DTOs.GetPvpLeaderboardRequestDto"
+   },
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 106
+  },
+  "ABH.Shared.DTOs.GetEventLeaderboardRequestDto": {
+   "f": {},
+   "base": "ABH.Shared.DTOs.GetLeaderboardRequestDto",
+   "baseTag": 1000
+  },
+  "ABH.Shared.DTOs.GetLeaderboardResponseDto": {
+   "f": {
+    "1": [
+     "Leaderboard",
+     "Dictionary<string,bool>"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 106
+  },
+  "ABH.Shared.DTOs.GetPvpLeaderboardRequestDto": {
+   "f": {},
+   "base": "ABH.Shared.DTOs.GetLeaderboardRequestDto",
+   "baseTag": 1001
+  },
+  "ABH.Shared.DTOs.TrackBossDefeatRequestDto": {
+   "f": {
+    "1": [
+     "EventLeaderboardId",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseRequestDto",
+   "baseTag": 102
+  },
+  "ABH.Shared.DTOs.TrackBossDefeatResponseDto": {
+   "f": {},
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 102
+  },
+  "ABH.Shared.Events.BalancingData.BonusEventBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "BonusType",
+     "enum:ABH.Shared.Generic.BonusEventType"
+    ],
+    "3": [
+     "BonusFactor",
+     "float"
+    ],
+    "4": [
+     "StartDate",
+     "uint"
+    ],
+    "5": [
+     "EndDate",
+     "uint"
+    ],
+    "6": [
+     "IconId",
+     "string"
+    ],
+    "7": [
+     "AtlasId",
+     "string"
+    ],
+    "8": [
+     "LocaId",
+     "string"
+    ],
+    "9": [
+     "TeasedBeforeRunning",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Events.BalancingData.PvPSeasonManagerBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "SeasonStartTimeStamp",
+     "uint"
+    ],
+    "3": [
+     "SeasonEndTimeStamp",
+     "uint"
+    ],
+    "4": [
+     "SeasonTurnAmount",
+     "int"
+    ],
+    "5": [
+     "PvPRewardLootTablesPerLeague",
+     "List<string>"
+    ],
+    "6": [
+     "PvPBonusLootTablesPerRank",
+     "List<string>"
+    ],
+    "7": [
+     "StarRatingForRanking",
+     "Dictionary<int,int>"
+    ],
+    "8": [
+     "RerollResultRequirement",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "9": [
+     "MaximumMatchmakingPlayers",
+     "uint"
+    ],
+    "10": [
+     "MaxLeague",
+     "int"
+    ],
+    "11": [
+     "LocaBaseId",
+     "string"
+    ],
+    "12": [
+     "MatchmakingStrategy",
+     "string"
+    ],
+    "13": [
+     "LobbyPrefix",
+     "string"
+    ],
+    "14": [
+     "OnlineMatchmakeTimeoutInSec",
+     "int"
+    ],
+    "15": [
+     "OnlineFallbackMatchmakingStrategy",
+     "string"
+    ],
+    "16": [
+     "FailedWithNoPlayersCountTillFallback",
+     "int"
+    ],
+    "17": [
+     "OfflineGetCompetitorsFunction",
+     "string"
+    ],
+    "18": [
+     "OfflineGetCompetitorsFallbackFunction",
+     "string"
+    ],
+    "19": [
+     "OfflineGetBattleFunction",
+     "string"
+    ],
+    "20": [
+     "TimeTillMatchmakingBattleRefreshes",
+     "int"
+    ],
+    "21": [
+     "HourOfDayToRefreshEnergyAndObjectives",
+     "int"
+    ],
+    "22": [
+     "MaxMatchmakingDifficulty",
+     "int"
+    ],
+    "23": [
+     "PvpRewardFirstRank",
+     "List<string>"
+    ],
+    "24": [
+     "RerollResultCostIncrease",
+     "float"
+    ],
+    "25": [
+     "RerollResultCostMax",
+     "float"
+    ],
+    "26": [
+     "TresholdRewards",
+     "Dictionary<int,string>"
+    ],
+    "27": [
+     "TrophyId",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Events.BalancingData.EventBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "MaxAmountOfEventItems",
+     "int"
+    ],
+    "3": [
+     "EventGeneratorItemLootTable",
+     "Dictionary<string,int>"
+    ],
+    "4": [
+     "AssetBaseId",
+     "string"
+    ],
+    "5": [
+     "LocaBaseId",
+     "string"
+    ],
+    "6": [
+     "EventRewardLootTableWheel",
+     "Dictionary<string,int>"
+    ],
+    "7": [
+     "EventBonusLootTablesPerRank",
+     "List<string>"
+    ],
+    "8": [
+     "StarRatingForRanking",
+     "Dictionary<int,int>"
+    ],
+    "9": [
+     "RerollResultRequirement",
+     "ABH.Shared.Models.Generic.Requirement"
+    ],
+    "10": [
+     "TimeForEncounterRespawnInSec",
+     "float"
+    ],
+    "11": [
+     "MaxNumberOfCollectibles",
+     "int"
+    ],
+    "12": [
+     "EventCollectibleGeneratorItemLootTable",
+     "Dictionary<string,int>"
+    ],
+    "13": [
+     "TimeForCollectibleRespawnInSec",
+     "float"
+    ],
+    "14": [
+     "MiniCampaignUnlockDelay",
+     "float"
+    ],
+    "16": [
+     "EventMiniCampaignItemLootTable",
+     "Dictionary<string,int>"
+    ],
+    "17": [
+     "EventBossItemLootTable",
+     "Dictionary<string,int>"
+    ],
+    "18": [
+     "BossId",
+     "string"
+    ],
+    "19": [
+     "EventRewardFirstRank",
+     "string"
+    ],
+    "20": [
+     "RerollResultCostIncrease",
+     "float"
+    ],
+    "21": [
+     "RerollResultCostMax",
+     "float"
+    ],
+    "22": [
+     "RewardChestIdMain",
+     "string"
+    ],
+    "23": [
+     "RewardChestIdFallback",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Events.BalancingData.EventManagerBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "EventId",
+     "string"
+    ],
+    "3": [
+     "EventTeaserStartTimeStamp",
+     "uint"
+    ],
+    "4": [
+     "EventStartTimeStamp",
+     "uint"
+    ],
+    "5": [
+     "EventEndTimeStamp",
+     "uint"
+    ],
+    "6": [
+     "MaximumMatchmakingPlayers",
+     "uint"
+    ],
+    "7": [
+     "MatchmakingStrategy",
+     "string"
+    ],
+    "8": [
+     "LobbyPrefix",
+     "string"
+    ],
+    "9": [
+     "OnlineMatchmakeTimeoutInSec",
+     "int"
+    ],
+    "10": [
+     "OnlineFallbackMatchmakingStrategy",
+     "string"
+    ],
+    "11": [
+     "FailedWithNoPlayersCountTillFallback",
+     "int"
+    ],
+    "12": [
+     "OfflineGetCompetitorsFunction",
+     "string"
+    ],
+    "13": [
+     "OfflineGetCompetitorsFallbackFunction",
+     "string"
+    ],
+    "14": [
+     "WaitTimeForOtherPlayerToFillBossList",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.LoadingHintBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ShowRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "3": [
+     "Weight",
+     "float"
+    ],
+    "4": [
+     "TargetAreas",
+     "List<enum:ABH.Shared.Generic.LoadingArea>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ThirdPartyIdBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "PaymentProductId",
+     "string"
+    ],
+    "3": [
+     "GamecenterAchievementId",
+     "string"
+    ],
+    "4": [
+     "ChimeraGooglePlayAchievementId",
+     "string"
+    ],
+    "5": [
+     "RovioGooglePlayAchievementId",
+     "string"
+    ],
+    "6": [
+     "XBoxLiveAchievementId",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.SocialEnvironmentBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "TimeForGetFriendBird",
+     "uint"
+    ],
+    "3": [
+     "TimeForFreeGachaRollSpawn",
+     "uint"
+    ],
+    "4": [
+     "HighMaxFreeRolls",
+     "int"
+    ],
+    "5": [
+     "LowMaxFreeRolls",
+     "int"
+    ],
+    "6": [
+     "MinFriendsForMaxFreeRolls",
+     "int"
+    ],
+    "7": [
+     "MightyEagleBirdReqirement",
+     "ABH.Shared.Models.Generic.Requirement"
+    ],
+    "8": [
+     "MaxFriendsInHighscoreList",
+     "int"
+    ],
+    "9": [
+     "FriendshipGateHelpCooldown",
+     "uint"
+    ],
+    "10": [
+     "FriendshipEssenceCooldown",
+     "uint"
+    ],
+    "11": [
+     "CacheFriendBirdTime",
+     "uint"
+    ],
+    "12": [
+     "FriendShipEssenceMessageCap",
+     "int"
+    ],
+    "13": [
+     "FacebookDailyBonus",
+     "Dictionary<string,int>"
+    ],
+    "14": [
+     "SkipCooldownRequirement",
+     "ABH.Shared.Models.Generic.Requirement"
+    ],
+    "15": [
+     "McCoolVisitMinCooldown",
+     "int"
+    ],
+    "16": [
+     "McCoolVisitMaxCooldown",
+     "int"
+    ],
+    "17": [
+     "MaxRewardsForPvp",
+     "int"
+    ],
+    "18": [
+     "PvPFallbackChanceHard",
+     "int"
+    ],
+    "19": [
+     "PvPFallbackChanceMedium",
+     "int"
+    ],
+    "20": [
+     "PvPFallbackEasy",
+     "Dictionary<string,int>"
+    ],
+    "21": [
+     "PvPFallbackMedium",
+     "Dictionary<string,int>"
+    ],
+    "22": [
+     "PvPFallbackHard",
+     "Dictionary<string,int>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ResourceCostPerLevelBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "AppliedItemNameId",
+     "string"
+    ],
+    "4": [
+     "FirstMaterialNameId",
+     "string"
+    ],
+    "5": [
+     "FirstMaterialAmount",
+     "int"
+    ],
+    "6": [
+     "SecondMaterialNameId",
+     "string"
+    ],
+    "7": [
+     "SecondMaterialAmount",
+     "int"
+    ],
+    "8": [
+     "ThirdMaterialNameId",
+     "string"
+    ],
+    "9": [
+     "ThirdMaterialAmount",
+     "int"
+    ],
+    "10": [
+     "FallbackItemName",
+     "string"
+    ],
+    "11": [
+     "FallbackItemCount",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ExperienceLevelBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Experience",
+     "int"
+    ],
+    "3": [
+     "LootTableAdditional",
+     "Dictionary<string,int>"
+    ],
+    "4": [
+     "MatchmakingRangeIndex",
+     "int"
+    ],
+    "5": [
+     "MasteryModifier",
+     "float"
+    ],
+    "6": [
+     "OldExperience",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.CraftingRecipeBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "ResultLoot",
+     "Dictionary<string,int>"
+    ],
+    "7": [
+     "RecipeCategoryType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ScoreBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ScorePerStarNeeded",
+     "int"
+    ],
+    "3": [
+     "ScoreForAllFullBirds",
+     "int"
+    ],
+    "4": [
+     "ScoreForAllFullPigs",
+     "int"
+    ],
+    "5": [
+     "PigScoreLossPerTurnInPercent",
+     "int"
+    ],
+    "6": [
+     "MinimumBirdScoreInPercent",
+     "int"
+    ],
+    "7": [
+     "MinimumPigScoreInPercent",
+     "int"
+    ],
+    "8": [
+     "ScorePerStrengthPoint",
+     "int"
+    ],
+    "9": [
+     "ScorePerBird",
+     "int"
+    ],
+    "10": [
+     "MinimumBannerScoreInPercent",
+     "int"
+    ],
+    "11": [
+     "ScoreForBannerDefeated",
+     "int"
+    ],
+    "12": [
+     "MaxPvPBirdDefeatsCounted",
+     "int"
+    ],
+    "13": [
+     "ScoreForPvPBirdDefeated",
+     "int"
+    ],
+    "14": [
+     "ScorePerStarNeededPvP",
+     "int"
+    ],
+    "15": [
+     "MaxScoreForBannerSurvive",
+     "int"
+    ],
+    "16": [
+     "PowerLevelFactorForDamage",
+     "int"
+    ],
+    "17": [
+     "PowerLevelFactorPerSetItemBird",
+     "int"
+    ],
+    "18": [
+     "PowerLevelFactorForCompleteSetBird",
+     "int"
+    ],
+    "19": [
+     "PowerLevelFactorPerSetItemBanner",
+     "int"
+    ],
+    "20": [
+     "PowerLevelFactorForCompleteSetBanner",
+     "int"
+    ],
+    "21": [
+     "PowerLevelDivideEndValue",
+     "int"
+    ],
+    "22": [
+     "PigPowerLevelDivideValue",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ShopBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Slots",
+     "int"
+    ],
+    "3": [
+     "Categories",
+     "List<string>"
+    ],
+    "4": [
+     "AssetId",
+     "string"
+    ],
+    "5": [
+     "LocaId",
+     "string"
+    ],
+    "6": [
+     "AtlasId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.SkillBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "AssetId",
+     "string"
+    ],
+    "3": [
+     "LocaId",
+     "string"
+    ],
+    "4": [
+     "SkillParameters",
+     "Dictionary<string,float>"
+    ],
+    "5": [
+     "SkillTemplateType",
+     "string"
+    ],
+    "6": [
+     "EffectDuration",
+     "int"
+    ],
+    "7": [
+     "TargetType",
+     "enum:ABH.Shared.Generic.SkillTargetTypes"
+    ],
+    "8": [
+     "EffectType",
+     "enum:ABH.Shared.Generic.SkillEffectTypes"
+    ],
+    "9": [
+     "TargetingBehavior",
+     "enum:ABH.Shared.Generic.PigTargetingBehavior"
+    ],
+    "10": [
+     "TargetAlreadyAffectedTargets",
+     "bool"
+    ],
+    "11": [
+     "TargetSelfPossible",
+     "bool"
+    ],
+    "12": [
+     "IconAssetId",
+     "string"
+    ],
+    "13": [
+     "IconAtlasId",
+     "string"
+    ],
+    "14": [
+     "EffectIconAtlasId",
+     "string"
+    ],
+    "15": [
+     "EffectIconAssetId",
+     "string"
+    ],
+    "16": [
+     "TargetCulling",
+     "List<string>"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BasicItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "SetAsNewInShop",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ConsumableItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "SkillNameId",
+     "string"
+    ],
+    "7": [
+     "SkillParameters",
+     "Dictionary<string,float>"
+    ],
+    "8": [
+     "SkillParametersDeltaPerLevel",
+     "Dictionary<string,float>"
+    ],
+    "9": [
+     "ConsumableStatckingType",
+     "string"
+    ],
+    "10": [
+     "ConversionPoints",
+     "int"
+    ],
+    "11": [
+     "InstantBuyOfferCategoryId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.ClassItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "SkillNameIds",
+     "List<string>"
+    ],
+    "7": [
+     "RestrictedBirdId",
+     "string"
+    ],
+    "8": [
+     "AttackBoostPerMasteryRank",
+     "List<float>"
+    ],
+    "9": [
+     "HealthBoostPerMasteryRank",
+     "List<float>"
+    ],
+    "10": [
+     "SkillCombos",
+     "List<ABH.Shared.Models.Generic.AiCombo>"
+    ],
+    "11": [
+     "ReplacementClassNameId",
+     "string"
+    ],
+    "12": [
+     "InterruptConditionCombos",
+     "List<string>"
+    ],
+    "13": [
+     "InterruptAction",
+     "enum:ABH.Shared.Generic.InterruptAction"
+    ],
+    "14": [
+     "Mastery",
+     "string"
+    ],
+    "15": [
+     "PvPSkillCombos",
+     "List<ABH.Shared.Models.Generic.AiCombo>"
+    ],
+    "16": [
+     "PvPSkillNameIds",
+     "List<string>"
+    ],
+    "17": [
+     "IsPremium",
+     "bool"
+    ],
+    "18": [
+     "AvailableAt",
+     "uint"
+    ],
+    "19": [
+     "TeasedAt",
+     "uint"
+    ],
+    "20": [
+     "Inactive",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.CraftingItemBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "Recipe",
+     "string"
+    ],
+    "7": [
+     "BaseItemNameId",
+     "string"
+    ],
+    "8": [
+     "ValueOfBaseItem",
+     "int"
+    ],
+    "9": [
+     "AtlasNameId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.EquipmentBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "ItemType",
+     "enum:ABH.Shared.Generic.InventoryItemType"
+    ],
+    "3": [
+     "AssetBaseId",
+     "string"
+    ],
+    "4": [
+     "LocaBaseId",
+     "string"
+    ],
+    "5": [
+     "SortPriority",
+     "int"
+    ],
+    "6": [
+     "BaseStat",
+     "int"
+    ],
+    "7": [
+     "StatPerLevel",
+     "int"
+    ],
+    "8": [
+     "StatPerQuality",
+     "int"
+    ],
+    "9": [
+     "StatPerQualityPercent",
+     "List<int>"
+    ],
+    "10": [
+     "AnimationIndex",
+     "int"
+    ],
+    "11": [
+     "IsRanged",
+     "bool"
+    ],
+    "12": [
+     "ProjectileAssetId",
+     "string"
+    ],
+    "13": [
+     "Perk",
+     "ABH.Shared.Models.Generic.EquipmentPerk"
+    ],
+    "14": [
+     "RestrictedBirdId",
+     "string"
+    ],
+    "15": [
+     "DirectAssetAndLoca",
+     "bool"
+    ],
+    "16": [
+     "CorrespondingSetItemId",
+     "string"
+    ],
+    "17": [
+     "AssetLevelOffset",
+     "int"
+    ],
+    "18": [
+     "AssetCycleCount",
+     "int"
+    ],
+    "19": [
+     "HitEffectSuffix",
+     "string"
+    ],
+    "20": [
+     "SetItemSkill",
+     "string"
+    ],
+    "21": [
+     "DirectProjectileAssetAndLoca",
+     "bool"
+    ],
+    "22": [
+     "Mainsource",
+     "enum:ABH.Shared.Generic.EquipmentSource"
+    ],
+    "23": [
+     "ShowAsNew",
+     "bool"
+    ],
+    "24": [
+     "HideInPreview",
+     "bool"
+    ],
+    "25": [
+     "PvpSetItemSkill",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.DTOs.Hello": {
+   "f": {
+    "1": [
+     "UniqueId",
+     "string"
+    ],
+    "2": [
+     "Hash",
+     "uint"
+    ],
+    "3": [
+     "v",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.DTOs.Ping": {
+   "f": {}
+  },
+  "ABH.Shared.Events.BalancingData.EventPlacementBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "SpawnAbleRequirements",
+     "List<ABH.Shared.Models.Generic.Requirement>"
+    ],
+    "3": [
+     "Category",
+     "string"
+    ],
+    "4": [
+     "OverrideBattleGroundName",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.BuyableShopOfferBalancingData": {
+   "f": {
+    "52": [
+     "DiscountPrice",
+     "int"
+    ],
+    "53": [
+     "DisplayAfterPurchase",
+     "bool"
+    ],
+    "54": [
+     "ExclusiveOffer",
+     "bool"
+    ]
+   },
+   "base": "ABH.Shared.BalancingData.BasicShopOfferBalancingData",
+   "baseTag": 50
+  },
+  "ABH.Shared.Models.AssetData": {
+   "f": {
+    "1": [
+     "Assets",
+     "Dictionary<string,ABH.Shared.Models.AssetInfo>"
+    ],
+    "2": [
+     "ZeroTheGuestProfileOnNextLogin",
+     "bool"
+    ],
+    "3": [
+     "FetchAndResetProfileOnNextLogin",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.AssetInfo": {
+   "f": {
+    "1": [
+     "Name",
+     "string"
+    ],
+    "2": [
+     "Hash",
+     "string"
+    ],
+    "3": [
+     "CdnURL",
+     "string"
+    ],
+    "4": [
+     "Os",
+     "string"
+    ],
+    "5": [
+     "DistributionChannel",
+     "string"
+    ],
+    "6": [
+     "ClientVersion",
+     "string"
+    ],
+    "7": [
+     "Size",
+     "long"
+    ],
+    "8": [
+     "FilePath",
+     "string"
+    ],
+    "9": [
+     "AssetVersion",
+     "int"
+    ],
+    "10": [
+     "Checksum",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Character.BossData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ],
+    "4": [
+     "IsUnavaliable",
+     "bool"
+    ],
+    "5": [
+     "EventNodeId",
+     "string"
+    ],
+    "6": [
+     "LastPositionSwapOnDefeat",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Character.TrophyData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Seasonid",
+     "int"
+    ],
+    "3": [
+     "FinishedLeagueId",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Character.BannerData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.SkinItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.WorldBossTeamData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "TeamColor",
+     "int"
+    ],
+    "3": [
+     "TeamPlayerSeeds",
+     "List<float>"
+    ],
+    "4": [
+     "ScorePenalty",
+     "float"
+    ],
+    "5": [
+     "TeamPlayerIds",
+     "List<string>"
+    ],
+    "6": [
+     "LastProcessedBossDefeat",
+     "uint"
+    ]
+   }
+  },
+  "ABH.Shared.Models.WorldEventBossData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "DefeatedTimestamp",
+     "List<uint>"
+    ],
+    "3": [
+     "Team1",
+     "ABH.Shared.Models.WorldBossTeamData"
+    ],
+    "4": [
+     "Team2",
+     "ABH.Shared.Models.WorldBossTeamData"
+    ],
+    "5": [
+     "OwnTeamId",
+     "int"
+    ],
+    "6": [
+     "NumberOfAttacks",
+     "int"
+    ],
+    "7": [
+     "DeathCount",
+     "int"
+    ],
+    "8": [
+     "VictoryCount",
+     "int"
+    ],
+    "9": [
+     "RewardStatus",
+     "enum:ABH.Shared.Generic.EventCampaignRewardStatus"
+    ],
+    "10": [
+     "LastDisplayedBossHealth",
+     "float"
+    ],
+    "11": [
+     "DefeatsToProcess",
+     "List<KeyValuePair<string,uint>>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.EventCampaignData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "CurrentHotSpotInstance",
+     "ABH.Shared.Models.HotspotData"
+    ],
+    "3": [
+     "HotSpotInstances",
+     "List<ABH.Shared.Models.HotspotData>"
+    ],
+    "4": [
+     "RewardStatus",
+     "enum:ABH.Shared.Generic.EventCampaignRewardStatus"
+    ]
+   }
+  },
+  "ABH.Shared.Models.ChronicleCaveData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "CronicleCaveFloors",
+     "List<ABH.Shared.Models.ChronicleCaveFloorData>"
+    ],
+    "3": [
+     "CurrentFloorIndex",
+     "int"
+    ],
+    "4": [
+     "CurrentHotSpotInstance",
+     "ABH.Shared.Models.HotspotData"
+    ],
+    "5": [
+     "CurrentBirdFloorIndex",
+     "int"
+    ],
+    "6": [
+     "VisitedDailyTreasureTimestamp",
+     "uint"
+    ]
+   }
+  },
+  "ABH.Shared.Models.ChronicleCaveFloorData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "FloorId",
+     "int"
+    ],
+    "3": [
+     "HotSpotInstances",
+     "List<ABH.Shared.Models.HotspotData>"
+    ],
+    "4": [
+     "FloorBaseLevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.PvPObjectiveData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Progress",
+     "int"
+    ],
+    "3": [
+     "Solved",
+     "bool"
+    ],
+    "4": [
+     "Difficulty",
+     "string"
+    ],
+    "5": [
+     "ProgressList",
+     "List<string>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.PvPSeasonManagerData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "CurrentLeague",
+     "int"
+    ],
+    "3": [
+     "CurrentSeason",
+     "int"
+    ],
+    "4": [
+     "CurrentSeasonState",
+     "enum:ABH.Shared.Generic.PvPSeasonState"
+    ],
+    "5": [
+     "CurrentSeasonTurn",
+     "ABH.Shared.Models.PvPTurnManagerData"
+    ],
+    "6": [
+     "HasPendingDemotionPopup",
+     "bool"
+    ],
+    "7": [
+     "CurrentRank",
+     "int"
+    ],
+    "8": [
+     "HighestLeagueRecord",
+     "int"
+    ],
+    "9": [
+     "UnderConstructionPopupShown",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.EventData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.EventManagerData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "CurentEventInstance",
+     "ABH.Shared.Models.EventData"
+    ],
+    "3": [
+     "CurrentScore",
+     "uint"
+    ],
+    "4": [
+     "CurrentState",
+     "enum:ABH.Shared.Generic.EventManagerState"
+    ],
+    "5": [
+     "MatchmakingScoreSubmitted",
+     "bool"
+    ],
+    "6": [
+     "CurrentOpponents",
+     "List<string>"
+    ],
+    "7": [
+     "MatchmakingScore",
+     "long"
+    ],
+    "8": [
+     "MatchmakingScoreOffset",
+     "int"
+    ],
+    "9": [
+     "CachedRolledResultWheelIndex",
+     "int"
+    ],
+    "10": [
+     "LastEncounterSpawnTime",
+     "uint"
+    ],
+    "11": [
+     "WatchedDailyEventRewardTimestamp",
+     "uint"
+    ],
+    "12": [
+     "LastCollectibleSpawnTime",
+     "uint"
+    ],
+    "13": [
+     "EventCampaignData",
+     "ABH.Shared.Models.EventCampaignData"
+    ],
+    "14": [
+     "EventBossData",
+     "ABH.Shared.Models.Character.BossData"
+    ],
+    "15": [
+     "PopupTeaserShown",
+     "bool"
+    ],
+    "16": [
+     "LeaderboardId",
+     "string"
+    ],
+    "17": [
+     "CheatingOpponents",
+     "List<string>"
+    ],
+    "18": [
+     "StartingPlayerLevel",
+     "int"
+    ],
+    "19": [
+     "ConfirmedChestLootId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.CustomMessage": {
+   "f": {
+    "1": [
+     "Key",
+     "string"
+    ],
+    "2": [
+     "NameId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.BannerItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ],
+    "6": [
+     "ItemSource",
+     "enum:ABH.Shared.Generic.EquipmentSource"
+    ],
+    "7": [
+     "EnchantmentLevel",
+     "int"
+    ],
+    "8": [
+     "EnchantmentProgress",
+     "float"
+    ],
+    "9": [
+     "Stars",
+     "int"
+    ],
+    "10": [
+     "IsAncient",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.EventItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ],
+    "6": [
+     "PositionId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.MasteryItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.PvPTurnManagerData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "CurrentSeason",
+     "int"
+    ],
+    "3": [
+     "CurrentScore",
+     "uint"
+    ],
+    "4": [
+     "CurrentState",
+     "enum:ABH.Shared.Generic.EventManagerState"
+    ],
+    "5": [
+     "MatchmakingScoreSubmitted",
+     "bool"
+    ],
+    "6": [
+     "CurrentOpponents",
+     "List<string>"
+    ],
+    "7": [
+     "MatchmakingScore",
+     "long"
+    ],
+    "8": [
+     "MatchmakingScoreOffset",
+     "int"
+    ],
+    "9": [
+     "CachedRolledResultWheelIndex",
+     "int"
+    ],
+    "10": [
+     "LastUsedPvpEnergy",
+     "uint"
+    ],
+    "11": [
+     "CurrentMatchingDifficulty",
+     "int"
+    ],
+    "12": [
+     "LeaderboardId",
+     "string"
+    ],
+    "13": [
+     "CheatingOpponents",
+     "List<string>"
+    ],
+    "14": [
+     "StartingPlayerLevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.SocialEnvironmentData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "SocialId",
+     "string"
+    ],
+    "3": [
+     "InvitedFriendIds",
+     "List<string>"
+    ],
+    "4": [
+     "AcceptedFriendIds",
+     "List<string>"
+    ],
+    "5": [
+     "GetBirdCooldowns",
+     "Dictionary<string,uint>"
+    ],
+    "6": [
+     "GetFreeGachaRollCooldowns",
+     "Dictionary<string,uint>"
+    ],
+    "7": [
+     "FreeGachaRollFriendIds",
+     "List<string>"
+    ],
+    "8": [
+     "LastGachaFreeRollSpawn",
+     "uint"
+    ],
+    "9": [
+     "PublicPlayerInstances",
+     "List<ABH.Shared.Models.PublicPlayerData>"
+    ],
+    "10": [
+     "FriendShipGateUnlocks",
+     "Dictionary<string,List<string>>"
+    ],
+    "11": [
+     "Messages",
+     "List<ABH.Shared.Models.MessageDataIncoming>"
+    ],
+    "12": [
+     "LocationProgress",
+     "Dictionary<enum:ABH.Shared.Generic.LocationType,int>"
+    ],
+    "13": [
+     "SocialPictureUrl",
+     "string"
+    ],
+    "14": [
+     "SocialPlayerName",
+     "string"
+    ],
+    "15": [
+     "IdLoginEmail",
+     "string"
+    ],
+    "16": [
+     "IdPassword",
+     "string"
+    ],
+    "17": [
+     "NewFriendShipGateUnlocks",
+     "Dictionary<string,List<string>>"
+    ],
+    "18": [
+     "PendingFriendIds",
+     "List<string>"
+    ],
+    "19": [
+     "LastMessagingCursor",
+     "string"
+    ],
+    "20": [
+     "FriendShipGateHelpCooldowns",
+     "Dictionary<string,uint>"
+    ],
+    "21": [
+     "FriendShipEssenceCooldown",
+     "uint"
+    ],
+    "22": [
+     "FetchedMessagesOnce",
+     "bool"
+    ],
+    "23": [
+     "FirstMessageFetchTime",
+     "uint"
+    ],
+    "24": [
+     "FriendShipEssenceMessageCapResetTime",
+     "uint"
+    ],
+    "25": [
+     "FriendShipEssenceMessageCapCount",
+     "int"
+    ],
+    "26": [
+     "ResendMessages",
+     "List<ABH.Shared.Models.MessageDataIncoming>"
+    ],
+    "27": [
+     "MatchmakingPlayerName",
+     "string"
+    ],
+    "28": [
+     "EventPlayerName",
+     "string"
+    ],
+    "29": [
+     "McCoolVisitsGachaTimestamp",
+     "uint"
+    ],
+    "30": [
+     "McCoolLendsBirdTimestamp",
+     "uint"
+    ],
+    "31": [
+     "McCoolSendsEssenceTimestamp",
+     "uint"
+    ],
+    "32": [
+     "FreePvpGachaRollFriendIds",
+     "List<string>"
+    ],
+    "33": [
+     "GetFreePvpGachaRollCooldowns",
+     "Dictionary<string,uint>"
+    ],
+    "34": [
+     "LastPvpGachaFreeRollSpawn",
+     "uint"
+    ],
+    "35": [
+     "McCoolVisitsPvpGachaTimestamp",
+     "uint"
+    ],
+    "36": [
+     "FriendShipEssenceMessageByBirdCapCount",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.PublicPlayerData": {
+   "f": {
+    "1": [
+     "SocialId",
+     "string"
+    ],
+    "2": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ],
+    "3": [
+     "Birds",
+     "List<ABH.Shared.Models.Character.BirdData>"
+    ],
+    "4": [
+     "ChronicleCave",
+     "ABH.Shared.Models.ChronicleCaveData"
+    ],
+    "5": [
+     "LocationProgress",
+     "Dictionary<enum:ABH.Shared.Generic.LocationType,int>"
+    ],
+    "6": [
+     "LastSaveTime",
+     "uint"
+    ],
+    "7": [
+     "Level",
+     "int"
+    ],
+    "8": [
+     "SocialPlayerName",
+     "string"
+    ],
+    "9": [
+     "SocialAvatarUrl",
+     "string"
+    ],
+    "10": [
+     "EventPlayerName",
+     "string"
+    ],
+    "11": [
+     "Banner",
+     "ABH.Shared.Models.Character.BannerData"
+    ],
+    "12": [
+     "PvPIndices",
+     "List<int>"
+    ],
+    "13": [
+     "PvPRank",
+     "int"
+    ],
+    "14": [
+     "League",
+     "int"
+    ],
+    "15": [
+     "Trophy",
+     "ABH.Shared.Models.Character.TrophyData"
+    ],
+    "16": [
+     "WorldBoss",
+     "ABH.Shared.Models.WorldEventBossData"
+    ],
+    "17": [
+     "RandomDecisionSeed",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.HotspotScoreData": {
+   "f": {
+    "1": [
+     "HotspotNameId",
+     "string"
+    ],
+    "2": [
+     "FriendId",
+     "string"
+    ],
+    "3": [
+     "Score",
+     "uint"
+    ]
+   }
+  },
+  "ABH.Shared.Models.MessageDataIncoming": {
+   "f": {
+    "1": [
+     "Id",
+     "string"
+    ],
+    "2": [
+     "MessageType",
+     "enum:ABH.Shared.Generic.MessageType"
+    ],
+    "3": [
+     "Sender",
+     "ABH.Shared.Models.FriendData"
+    ],
+    "4": [
+     "ReceivedAt",
+     "uint"
+    ],
+    "5": [
+     "UsedAt",
+     "uint"
+    ],
+    "6": [
+     "ViewedAt",
+     "uint"
+    ],
+    "7": [
+     "SentAt",
+     "uint"
+    ],
+    "8": [
+     "Parameter1",
+     "string"
+    ],
+    "9": [
+     "Parameter2",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.MessageDataOutgoing": {
+   "f": {
+    "1": [
+     "Id",
+     "string"
+    ],
+    "2": [
+     "MessageType",
+     "enum:ABH.Shared.Generic.MessageType"
+    ],
+    "3": [
+     "SenderId",
+     "string"
+    ],
+    "4": [
+     "ReceivedAt",
+     "uint"
+    ],
+    "5": [
+     "UsedAt",
+     "uint"
+    ],
+    "6": [
+     "ViewedAt",
+     "uint"
+    ],
+    "7": [
+     "SentAt",
+     "uint"
+    ],
+    "8": [
+     "Parameter1",
+     "string"
+    ],
+    "9": [
+     "Parameter2",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.SerializedLocalizedTexts": {
+   "f": {
+    "1": [
+     "LanguageId",
+     "string"
+    ],
+    "2": [
+     "Texts",
+     "Dictionary<string,string>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.TimingData": {
+   "f": {
+    "1": [
+     "ServerSyncTime",
+     "int"
+    ],
+    "2": [
+     "ClientSyncTime",
+     "int"
+    ],
+    "3": [
+     "LatestClientTimeReturned",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.AchievementData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "PvpfightsWon",
+     "int"
+    ],
+    "3": [
+     "MaxLeagueReached",
+     "int"
+    ],
+    "4": [
+     "ObjectivesCompleted",
+     "int"
+    ],
+    "5": [
+     "DefeatedClasses",
+     "List<string>"
+    ],
+    "6": [
+     "PlayedClasses",
+     "List<string>"
+    ],
+    "7": [
+     "BannerSetCompleted",
+     "bool"
+    ],
+    "8": [
+     "Pvpunlocked",
+     "bool"
+    ],
+    "9": [
+     "ReachedTopSpotAnyLeague",
+     "bool"
+    ],
+    "10": [
+     "EventCompletedZombie",
+     "bool"
+    ],
+    "11": [
+     "EventCompletedPirate",
+     "bool"
+    ],
+    "12": [
+     "EventCompletedNinja",
+     "bool"
+    ],
+    "13": [
+     "ReachedTopSpotEvent",
+     "bool"
+    ],
+    "14": [
+     "ReachedTopSpotDiamondLeague",
+     "bool"
+    ],
+    "15": [
+     "PvpfightsWonAchieved",
+     "bool"
+    ],
+    "16": [
+     "ObjectivesCompletedAchieved",
+     "bool"
+    ],
+    "17": [
+     "ChronicleCavesCompletedAchieved",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.InventoryBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "DefaultInventoryContent",
+     "Dictionary<string,int>"
+    ],
+    "3": [
+     "InitializingLevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.BalancingData.LootTableBalancingData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "LootTableEntries",
+     "List<ABH.Shared.Models.Generic.LootTableEntry>"
+    ],
+    "3": [
+     "Type",
+     "enum:ABH.Shared.Generic.LootTableType"
+    ],
+    "4": [
+     "PrefabId",
+     "string"
+    ],
+    "5": [
+     "LocaId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.DTOs.HelloResponse": {
+   "f": {
+    "1": [
+     "UserToken",
+     "string"
+    ]
+   },
+   "base": "ABH.Shared.DTOs.BaseResponseDto",
+   "baseTag": 81
+  },
+  "ABH.Shared.Models.Generic.LootTableEntry": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "LevelMinIncl",
+     "int"
+    ],
+    "3": [
+     "LevelMaxExcl",
+     "int"
+    ],
+    "4": [
+     "Probability",
+     "float"
+    ],
+    "5": [
+     "BaseValue",
+     "int"
+    ],
+    "6": [
+     "Span",
+     "int"
+    ],
+    "7": [
+     "CurrentPlayerLevelDelta",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.BattleParticipantTableEntry": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "LevelDifference",
+     "int"
+    ],
+    "3": [
+     "Probability",
+     "float"
+    ],
+    "4": [
+     "Amount",
+     "float"
+    ],
+    "5": [
+     "Unique",
+     "bool"
+    ],
+    "6": [
+     "ForcePercent",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.BattleEffect": {
+   "f": {
+    "1": [
+     "EffectType",
+     "enum:ABH.Shared.Generic.BattleEffectType"
+    ],
+    "2": [
+     "EffectTrigger",
+     "enum:ABH.Shared.Generic.EffectTriggerType"
+    ],
+    "3": [
+     "Duration",
+     "int"
+    ],
+    "4": [
+     "Values",
+     "List<float>"
+    ],
+    "5": [
+     "EffectAtlasId",
+     "string"
+    ],
+    "6": [
+     "EffectAssetId",
+     "string"
+    ],
+    "7": [
+     "AfflicionType",
+     "enum:ABH.Shared.Generic.SkillEffectTypes"
+    ],
+    "8": [
+     "extraString",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.EquipmentPerk": {
+   "f": {
+    "1": [
+     "Type",
+     "enum:ABH.Shared.Generic.PerkType"
+    ],
+    "2": [
+     "ProbablityInPercent",
+     "float"
+    ],
+    "3": [
+     "PerkValue",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.NamedFloatValueTable": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Value",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.LootInfoData": {
+   "f": {
+    "1": [
+     "Value",
+     "int"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Quality",
+     "int"
+    ],
+    "4": [
+     "IsAncient",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.LevelRangeValueTable": {
+   "f": {
+    "1": [
+     "FromLevel",
+     "int"
+    ],
+    "2": [
+     "ToLevel",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.Requirement": {
+   "f": {
+    "1": [
+     "RequirementType",
+     "enum:ABH.Shared.Generic.RequirementType"
+    ],
+    "2": [
+     "NameId",
+     "string"
+    ],
+    "3": [
+     "Value",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.SaleItemDetails": {
+   "f": {
+    "1": [
+     "SubjectId",
+     "string"
+    ],
+    "2": [
+     "SaleParameter",
+     "enum:ABH.Shared.Generic.SaleParameter"
+    ],
+    "3": [
+     "ChangedValue",
+     "int"
+    ],
+    "4": [
+     "ReplacementProductId",
+     "string"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.AiCombo": {
+   "f": {
+    "1": [
+     "Percentage",
+     "float"
+    ],
+    "2": [
+     "ComboChain",
+     "List<string>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Generic.VictoryCondition": {
+   "f": {
+    "1": [
+     "Type",
+     "enum:ABH.Shared.Generic.VictoryConditionTypes"
+    ],
+    "2": [
+     "NameId",
+     "string"
+    ],
+    "3": [
+     "Value",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Character.BirdData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ],
+    "4": [
+     "IsUnavaliable",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.ClassItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ],
+    "6": [
+     "ExperienceForNextLevel",
+     "float"
+    ]
+   }
+  },
+  "ABH.Shared.Models.Character.PigData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ]
+   }
+  },
+  "ABH.Shared.Models.FriendData": {
+   "f": {
+    "1": [
+     "FirstName",
+     "string"
+    ],
+    "2": [
+     "Id",
+     "string"
+    ],
+    "3": [
+     "PictureUrl",
+     "string"
+    ],
+    "4": [
+     "IsSilhouettePicture",
+     "bool"
+    ],
+    "5": [
+     "HasBonus",
+     "bool"
+    ],
+    "6": [
+     "Level",
+     "int"
+    ],
+    "7": [
+     "IsNPC",
+     "bool"
+    ],
+    "8": [
+     "IsInstalled",
+     "bool"
+    ],
+    "9": [
+     "NeedsPayment",
+     "bool"
+    ],
+    "10": [
+     "PvpRank",
+     "int"
+    ],
+    "11": [
+     "PvpLeague",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.HotspotData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "UnlockState",
+     "enum:ABH.Shared.Generic.HotspotUnlockState"
+    ],
+    "3": [
+     "StarCount",
+     "int"
+    ],
+    "4": [
+     "LastVisitDateTime",
+     "DateTime"
+    ],
+    "5": [
+     "Looted",
+     "bool"
+    ],
+    "6": [
+     "Score",
+     "int"
+    ],
+    "7": [
+     "RandomSeed",
+     "int"
+    ],
+    "8": [
+     "AnimationState",
+     "enum:ABH.Shared.Generic.HotspotAnimationState"
+    ],
+    "9": [
+     "CompletionPlayerLevel",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "StoryItems",
+     "List<ABH.Shared.Models.InventoryItems.BasicItemData>"
+    ],
+    "3": [
+     "PlayerStats",
+     "List<ABH.Shared.Models.InventoryItems.BasicItemData>"
+    ],
+    "4": [
+     "ClassItems",
+     "List<ABH.Shared.Models.InventoryItems.ClassItemData>"
+    ],
+    "5": [
+     "MainHandItems",
+     "List<ABH.Shared.Models.InventoryItems.EquipmentData>"
+    ],
+    "6": [
+     "OffHandItems",
+     "List<ABH.Shared.Models.InventoryItems.EquipmentData>"
+    ],
+    "7": [
+     "CraftingResourceItems",
+     "List<ABH.Shared.Models.InventoryItems.CraftingItemData>"
+    ],
+    "8": [
+     "CraftingIngredientItems",
+     "List<ABH.Shared.Models.InventoryItems.CraftingItemData>"
+    ],
+    "9": [
+     "ConsumableItems",
+     "List<ABH.Shared.Models.InventoryItems.ConsumableItemData>"
+    ],
+    "10": [
+     "CraftingRecipesItems",
+     "List<ABH.Shared.Models.InventoryItems.CraftingRecipeData>"
+    ],
+    "11": [
+     "DelayedRewards",
+     "Dictionary<string,int>"
+    ],
+    "12": [
+     "EventItems",
+     "List<ABH.Shared.Models.InventoryItems.EventItemData>"
+    ],
+    "13": [
+     "MasteryItems",
+     "List<ABH.Shared.Models.InventoryItems.MasteryItemData>"
+    ],
+    "14": [
+     "BannerItems",
+     "List<ABH.Shared.Models.InventoryItems.BannerItemData>"
+    ],
+    "15": [
+     "TrophyItems",
+     "List<ABH.Shared.Models.InventoryItems.BasicItemData>"
+    ],
+    "16": [
+     "CollectionComponents",
+     "List<ABH.Shared.Models.InventoryItems.BasicItemData>"
+    ],
+    "17": [
+     "SkinItems",
+     "List<ABH.Shared.Models.InventoryItems.SkinItemData>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.ConsumableItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.BasicItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ],
+    "6": [
+     "IsNewInShop",
+     "int"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.CraftingRecipeData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ],
+    "6": [
+     "IsNewInShop",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.CraftingItemData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "IsNew",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.InventoryItems.EquipmentData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "Value",
+     "int"
+    ],
+    "4": [
+     "Quality",
+     "int"
+    ],
+    "5": [
+     "ScrapLoot",
+     "Dictionary<string,int>"
+    ],
+    "6": [
+     "IsNew",
+     "bool"
+    ],
+    "7": [
+     "ItemSource",
+     "enum:ABH.Shared.Generic.EquipmentSource"
+    ],
+    "8": [
+     "EnchantmentLevel",
+     "int"
+    ],
+    "9": [
+     "EnchantmentProgress",
+     "float"
+    ],
+    "10": [
+     "IsAncient",
+     "bool"
+    ]
+   }
+  },
+  "ABH.Shared.Models.PlayerData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "Level",
+     "int"
+    ],
+    "3": [
+     "World",
+     "ABH.Shared.Models.WorldData"
+    ],
+    "4": [
+     "Inventory",
+     "ABH.Shared.Models.InventoryData"
+    ],
+    "5": [
+     "Birds",
+     "List<ABH.Shared.Models.Character.BirdData>"
+    ],
+    "6": [
+     "ParserVersion",
+     "string"
+    ],
+    "7": [
+     "LastSaveTimestamp",
+     "uint"
+    ],
+    "8": [
+     "DeviceName",
+     "string"
+    ],
+    "9": [
+     "Experience",
+     "float"
+    ],
+    "10": [
+     "TutorialTracks",
+     "Dictionary<string,int>"
+    ],
+    "11": [
+     "GoldenPigHotspotId",
+     "string"
+    ],
+    "12": [
+     "LastGoldenPigSpawnTime",
+     "uint"
+    ],
+    "13": [
+     "LastGoldenPigFailTime",
+     "uint"
+    ],
+    "14": [
+     "IsMusicMuted",
+     "bool"
+    ],
+    "15": [
+     "IsSoundMuted",
+     "bool"
+    ],
+    "16": [
+     "CurrentClassUpgradeShopOffers",
+     "List<string>"
+    ],
+    "17": [
+     "NextClassUpgradeShopOffers",
+     "List<string>"
+    ],
+    "18": [
+     "LastClassSwitchTime",
+     "uint"
+    ],
+    "19": [
+     "SelectedBirdIndices",
+     "List<int>"
+    ],
+    "20": [
+     "PendingFeatureUnlocks",
+     "List<string>"
+    ],
+    "21": [
+     "ChronicleCave",
+     "ABH.Shared.Models.ChronicleCaveData"
+    ],
+    "22": [
+     "IdentityAccessToken",
+     "string"
+    ],
+    "23": [
+     "SocialEnvironment",
+     "ABH.Shared.Models.SocialEnvironmentData"
+    ],
+    "24": [
+     "CurrentSpecialShopOffers",
+     "Dictionary<string,DateTime>"
+    ],
+    "25": [
+     "ClientVersion",
+     "string"
+    ],
+    "26": [
+     "UserToken",
+     "string"
+    ],
+    "27": [
+     "LastResourceNodeSpawnTime",
+     "uint"
+    ],
+    "28": [
+     "TemporaryOpenHotspots",
+     "List<string>"
+    ],
+    "29": [
+     "ShopOffersNew",
+     "Dictionary<string,bool>"
+    ],
+    "30": [
+     "DungeonsAlreadyPlayedToday",
+     "List<string>"
+    ],
+    "31": [
+     "SkynestAnalyticsSessionId",
+     "uint"
+    ],
+    "32": [
+     "NotificationUsageState",
+     "int"
+    ],
+    "33": [
+     "IsUserConverted",
+     "bool"
+    ],
+    "34": [
+     "LastInventoryBalanceTime",
+     "uint"
+    ],
+    "35": [
+     "HasNewOnWorlmap",
+     "bool"
+    ],
+    "36": [
+     "CreationDate",
+     "uint"
+    ],
+    "37": [
+     "LastAdShownTime",
+     "uint"
+    ],
+    "38": [
+     "UniqueSpecialShopOffers",
+     "List<string>"
+    ],
+    "39": [
+     "SponsoredAdUses",
+     "Dictionary<string,uint>"
+    ],
+    "40": [
+     "CurrentSponsoredBuff",
+     "string"
+    ],
+    "41": [
+     "RovioIdRegisterOnce",
+     "bool"
+    ],
+    "42": [
+     "LastGoldenPigDefeatedTime",
+     "uint"
+    ],
+    "43": [
+     "RestedBonusLastPauseTimeStart",
+     "uint"
+    ],
+    "44": [
+     "RestedBonusPauseTimeSum",
+     "uint"
+    ],
+    "45": [
+     "RestedBonusBattles",
+     "int"
+    ],
+    "46": [
+     "RestedBonusUIShowenOnes",
+     "bool"
+    ],
+    "47": [
+     "RestedBonusExhaustedShowenOnes",
+     "bool"
+    ],
+    "48": [
+     "AcknowledgedCustomMessages",
+     "List<ABH.Shared.Models.CustomMessage>"
+    ],
+    "49": [
+     "LastRainbowRiotTime",
+     "uint"
+    ],
+    "50": [
+     "CurrentEventManager",
+     "ABH.Shared.Models.EventManagerData"
+    ],
+    "51": [
+     "LastFinishedEventManager",
+     "ABH.Shared.Models.EventManagerData"
+    ],
+    "52": [
+     "ActivityIndicator",
+     "int"
+    ],
+    "53": [
+     "EventFinishStatistic",
+     "List<int>"
+    ],
+    "54": [
+     "PendingClassRankUps",
+     "Dictionary<string,int>"
+    ],
+    "55": [
+     "LastEnergyAddTime",
+     "uint"
+    ],
+    "56": [
+     "DojoOffersBought",
+     "int"
+    ],
+    "57": [
+     "RestedBonusPopupDisplayed",
+     "bool"
+    ],
+    "58": [
+     "PvPBanner",
+     "ABH.Shared.Models.Character.BannerData"
+    ],
+    "59": [
+     "PvpSeasonManager",
+     "ABH.Shared.Models.PvPSeasonManagerData"
+    ],
+    "60": [
+     "PvpObjectives",
+     "List<ABH.Shared.Models.PvPObjectiveData>"
+    ],
+    "61": [
+     "SelectedPvPBirdIndices",
+     "List<int>"
+    ],
+    "62": [
+     "WonAvengerByStars",
+     "bool"
+    ],
+    "63": [
+     "HasPendingSeasonendPopup",
+     "bool"
+    ],
+    "64": [
+     "m_CachedSeasonName",
+     "string"
+    ],
+    "65": [
+     "UtcOffset",
+     "int"
+    ],
+    "66": [
+     "LastTimezonePersistTimestamp",
+     "uint"
+    ],
+    "67": [
+     "IsDaylightSavingTime",
+     "bool"
+    ],
+    "68": [
+     "AchievementTracking",
+     "ABH.Shared.Models.AchievementData"
+    ],
+    "69": [
+     "EnterNicknameTutorialDone",
+     "uint"
+    ],
+    "70": [
+     "PvPTrophy",
+     "ABH.Shared.Models.Character.TrophyData"
+    ],
+    "71": [
+     "HighestFinishedLeague",
+     "int"
+    ],
+    "72": [
+     "HardCurrencySpent",
+     "int"
+    ],
+    "73": [
+     "OverAllSeasonPvpPoints",
+     "Dictionary<string,int>"
+    ],
+    "74": [
+     "EventEnergyTutorialDisplayed",
+     "bool"
+    ],
+    "75": [
+     "PvPTutorialDisplayState",
+     "uint"
+    ],
+    "76": [
+     "LastDailyGiftClaimedTime",
+     "uint"
+    ],
+    "77": [
+     "GiftsClaimedThisMonth",
+     "uint"
+    ],
+    "78": [
+     "CoinFlipLoseChance",
+     "float"
+    ],
+    "79": [
+     "NextGoldenPigSpawnOffset",
+     "int"
+    ],
+    "80": [
+     "SetInfoDisplayed",
+     "bool"
+    ],
+    "81": [
+     "BossIntrosPlayed",
+     "List<string>"
+    ],
+    "82": [
+     "SetItemsInTotal",
+     "uint"
+    ],
+    "83": [
+     "IsExtraRainbowRiot",
+     "bool"
+    ],
+    "84": [
+     "FirstReviveUsed",
+     "bool"
+    ],
+    "85": [
+     "CharityPopupsDisplayed",
+     "List<string>"
+    ],
+    "86": [
+     "WorldBoss",
+     "ABH.Shared.Models.WorldEventBossData"
+    ],
+    "87": [
+     "WorldBossPlayersAttacksTimestamps",
+     "Dictionary<string,List<uint>>"
+    ],
+    "88": [
+     "UnprocessedBossDefeats",
+     "int"
+    ],
+    "90": [
+     "UnprocessedBossVictories",
+     "int"
+    ],
+    "91": [
+     "UnprocessedBossKillingBlow",
+     "bool"
+    ],
+    "92": [
+     "BossWonTime",
+     "uint"
+    ],
+    "93": [
+     "BossStartTime",
+     "uint"
+    ],
+    "94": [
+     "RandomDecisionSeed",
+     "float"
+    ],
+    "95": [
+     "OverrideProfileMerger",
+     "bool"
+    ],
+    "96": [
+     "HighestPowerLevelEver",
+     "int"
+    ],
+    "97": [
+     "TimeStampOfLastVideoGacha",
+     "uint"
+    ],
+    "98": [
+     "TimeStampOfLastVideoPvPGacha",
+     "uint"
+    ],
+    "99": [
+     "ShownShopPopups",
+     "List<string>"
+    ],
+    "100": [
+     "CurrentPvPBuff",
+     "string"
+    ],
+    "101": [
+     "CurrentCooldownOffers",
+     "Dictionary<string,DateTime>"
+    ],
+    "102": [
+     "BonusShardsGainedToday",
+     "bool"
+    ],
+    "103": [
+     "EquippedSkins",
+     "Dictionary<string,string>"
+    ],
+    "104": [
+     "LastRatingSuccessVersion",
+     "string"
+    ],
+    "105": [
+     "LastRatingFailTimestamp",
+     "uint"
+    ],
+    "106": [
+     "LostAnyPvpBattle",
+     "bool"
+    ],
+    "107": [
+     "LastwatchedNewsItems",
+     "List<string>"
+    ],
+    "108": [
+     "ExperienceForNextLevel",
+     "int"
+    ],
+    "109": [
+     "NotificationPopupShown",
+     "uint"
+    ],
+    "110": [
+     "NotificationPopupsAmount",
+     "int"
+    ],
+    "111": [
+     "IsNewCreatedAccount",
+     "bool"
+    ],
+    "112": [
+     "CollectiblesPerEvent",
+     "Dictionary<string,int>"
+    ],
+    "113": [
+     "TimeStampOfLastVideoObjectives",
+     "uint"
+    ],
+    "114": [
+     "ObjectiveVideoFreeRefreshUsed",
+     "bool"
+    ],
+    "115": [
+     "ConvertionFor153",
+     "bool"
+    ],
+    "116": [
+     "CachedChestRewardItem",
+     "string"
+    ],
+    "117": [
+     "CinematricIntroStarted",
+     "bool"
+    ],
+    "118": [
+     "SalesHistory",
+     "Dictionary<string,DateTime>"
+    ],
+    "119": [
+     "CalendarChestLootWon",
+     "Dictionary<int,string>"
+    ],
+    "120": [
+     "FreeFusionused",
+     "bool"
+    ],
+    "121": [
+     "DailyPvpObjectivesRerolled",
+     "int"
+    ],
+    "122": [
+     "TotalDollarsSpent",
+     "float"
+    ],
+    "123": [
+     "UnresolvedHotspotsLost",
+     "Dictionary<string,int>"
+    ],
+    "124": [
+     "TimeStampOfLastPurchase",
+     "uint"
+    ],
+    "125": [
+     "SaleQueue",
+     "List<string>"
+    ],
+    "126": [
+     "TimeStampOfLastStickyPurchase",
+     "uint"
+    ],
+    "127": [
+     "ChainPurchaseHistory",
+     "Dictionary<string,List<string>>"
+    ],
+    "128": [
+     "LastPrivateSale",
+     "KeyValuePair<string,uint>"
+    ],
+    "129": [
+     "CachedLootFromPurchase",
+     "Dictionary<string,List<string>>"
+    ],
+    "130": [
+     "OffersEndedWithoutPurchase",
+     "List<string>"
+    ],
+    "131": [
+     "OffersPurchased",
+     "List<string>"
+    ],
+    "132": [
+     "OffersEnded",
+     "List<string>"
+    ],
+    "133": [
+     "TreshholdRewardsPerSeasonClaimed",
+     "Dictionary<string,int>"
+    ],
+    "134": [
+     "PlaysHardModeBoss",
+     "bool"
+    ],
+    "135": [
+     "PlaysHardModeDungeon",
+     "bool"
+    ],
+    "136": [
+     "TimeStampOfLastFreeGacha",
+     "uint"
+    ],
+    "137": [
+     "TimeStampOfLastFreePvPGacha",
+     "uint"
+    ],
+    "138": [
+     "MissingClassForSkinPopup",
+     "string"
+    ],
+    "139": [
+     "TimeStampOfLastCinemaVideo",
+     "uint"
+    ],
+    "140": [
+     "RovioId",
+     "string"
+    ],
+    "141": [
+     "TimeStampOfLastEventPointVideoBoost",
+     "uint"
+    ],
+    "142": [
+     "TimeStampOfLastArenaPointVideoBoost",
+     "uint"
+    ],
+    "143": [
+     "m_CachedPvpTrophyId",
+     "int"
+    ],
+    "144": [
+     "BoughtInfiniteOffers",
+     "List<string>"
+    ]
+   }
+  },
+  "ABH.Shared.Models.SocialEventData": {
+   "f": {
+    "1": [
+     "EventType",
+     "enum:ABH.Shared.Models.SocialEventType"
+    ]
+   }
+  },
+  "ABH.Shared.Models.WorldData": {
+   "f": {
+    "1": [
+     "NameId",
+     "string"
+    ],
+    "2": [
+     "HotSpotInstances",
+     "List<ABH.Shared.Models.HotspotData>"
+    ],
+    "3": [
+     "CurrentHotSpotInstance",
+     "ABH.Shared.Models.HotspotData"
+    ],
+    "4": [
+     "DailyHotspotInstance",
+     "ABH.Shared.Models.HotspotData"
+    ]
+   }
+  }
+ },
+ "enums": {
+  "ABH.Shared.Generic.BattleEffectType": {
+   "0": "None",
+   "1": "Evade",
+   "2": "Miss",
+   "3": "DoDamage",
+   "4": "DoWeaponDamage",
+   "5": "DealFriendlyFireDamage",
+   "6": "IncreaseDamage",
+   "7": "IncreaseDamageSet",
+   "8": "DoHeal",
+   "9": "Taunt",
+   "10": "DebuffAttacker",
+   "11": "TemporaryHealthBuff",
+   "12": "ReduceDamageReceivedIfSheltering",
+   "13": "ReduceDamageReceived",
+   "14": "Tumble",
+   "15": "Protect",
+   "16": "Thorn",
+   "17": "ApplyStunDelayed",
+   "18": "Stun",
+   "19": "SlowMotionOnEnemies",
+   "20": "Charge",
+   "21": "ReduceDamageDealt",
+   "22": "StunAttacker",
+   "23": "Sheltered",
+   "24": "ShelterAndCounter",
+   "25": "Counter",
+   "26": "CounterWithSource",
+   "27": "ModifyDamageByRage",
+   "28": "RageBlocked",
+   "29": "ModifyDamageByHealth",
+   "30": "ModifyDamageByHealthTreshold",
+   "31": "HealCounter",
+   "32": "HealLink",
+   "33": "HealOnAttackTarget",
+   "34": "VolleyDamage",
+   "35": "SpreadDamage",
+   "36": "HealOnDOT",
+   "37": "StealHealing",
+   "38": "HealForTurnDamage",
+   "39": "IncreaseRage",
+   "40": "ReduceRage",
+   "41": "TriggerReviveSkill",
+   "42": "Reflect",
+   "43": "ReduceHealingReceived",
+   "44": "IncreaseHealingReceived",
+   "45": "IncreaseDamagePermanent",
+   "46": "IncreaseDamageVsRed",
+   "47": "IncreaseDamageVsYellow",
+   "48": "IncreaseDamageVsWhite",
+   "49": "IncreaseDamageVsBlack",
+   "50": "IncreaseDamageVsBlues",
+   "51": "IncreaseHealthPermanent",
+   "52": "IncreaseDamagePermanentOnce",
+   "53": "IncreaseHealthPermanentOnce",
+   "54": "IncreaseHealthPermanentOnceSet",
+   "55": "LeechHealth",
+   "56": "Crit",
+   "57": "ReviveOnDeath",
+   "58": "IncreaseDamageReceived",
+   "59": "IgnoreDamageIfLower",
+   "60": "IgnoreDamageIfHigher",
+   "61": "DropGold",
+   "62": "ModifyDamageByDefeatedPig",
+   "63": "ImmunityToCurses",
+   "64": "ImmunityToTaunt",
+   "65": "ImmunityToPurge",
+   "66": "DoFixedDamageDelayed",
+   "67": "DoFixedHealDelayed",
+   "68": "DoHealDelayed",
+   "69": "AddDamageWhenStunned",
+   "70": "AddDamageWhenStunnedFixed",
+   "71": "SummonCombatant",
+   "72": "IncreaseDamageDelayed",
+   "73": "ReduceDamageReceivedDelayed",
+   "74": "ReflectDelayed",
+   "75": "RefundConsumable",
+   "76": "DealDamageAndSelfDestruct",
+   "77": "DoNotGetKilledByBird",
+   "78": "AttackSameEnemy",
+   "79": "IncreaseRageOnAttacked",
+   "80": "ChanceToDispel",
+   "81": "ChanceToStun",
+   "82": "ChanceToStunSelf",
+   "83": "ChanceToChain",
+   "84": "HealBanner",
+   "85": "ReductionPerBirdAlive",
+   "86": "ReduceRageDamage",
+   "87": "RageblockAttacker",
+   "88": "ResistDispel",
+   "89": "Mocking",
+   "90": "DealDamageAndApplyStunDelayed",
+   "91": "ChangeAttackSkill",
+   "92": "BurnCurses",
+   "93": "Execute",
+   "94": "ChanceToReduceDamage",
+   "95": "LeechBlessingsForHealth",
+   "96": "ResistCurse",
+   "97": "ShareDamage",
+   "98": "ReduceRespawnDuration",
+   "99": "StealHeal",
+   "100": "DamageBanner",
+   "101": "ResetCharge",
+   "102": "IncreaseDamageToBanner",
+   "103": "ModifyHealingByHealthTreshold",
+   "104": "MirrorCurse",
+   "105": "ModifyDamageVsDebuff",
+   "106": "AttackRandomEnemy",
+   "107": "ReduceCharge",
+   "108": "TurnDamageIntoHealing",
+   "109": "TriggerEggSurprise",
+   "110": "Immunity",
+   "111": "TriggerShield",
+   "112": "TriggerBoost",
+   "113": "TriggerApocalypse",
+   "114": "CleanUndead",
+   "115": "LimitDamageToMaxhp",
+   "116": "ModifyDamageByBuffs",
+   "117": "TauntAll",
+   "118": "SpreadPlague",
+   "119": "ModifyCriticalStrike",
+   "120": "ModifyBedtime",
+   "121": "ModifyChainAttack",
+   "122": "ModifyHocusPokus",
+   "123": "ModifyDispel",
+   "124": "ModifyVigor",
+   "125": "ModifyMight",
+   "126": "ModifyVitality",
+   "127": "AddBonusTurn",
+   "128": "AddBonusTurnPvP"
+  },
+  "ABH.Shared.Generic.BattleParticipantTableType": {
+   "0": "IgnoreStrength",
+   "1": "Weighted",
+   "2": "Probability"
+  },
+  "ABH.Shared.Generic.BonusEventType": {
+   "1": "DungeonBonus",
+   "2": "ArenaPointBonus",
+   "3": "ShardsForObjective",
+   "4": "CcLootBonus",
+   "5": "RainbowbarBonus",
+   "6": "MasteryBonus"
+  },
+  "ABH.Shared.Generic.CharacterSizeType": {
+   "0": "Small",
+   "1": "Medium",
+   "2": "Large",
+   "3": "Boss"
+  },
+  "ABH.Shared.Generic.ConditionalLootTableDropTrigger": {
+   "0": "NotFirstStartUp",
+   "1": "FirstStartUp",
+   "2": "RemoveNotFirstStartUp"
+  },
+  "ABH.Shared.Generic.EffectTriggerType": {
+   "0": "None",
+   "1": "Instant",
+   "2": "OnReceiveDamage",
+   "3": "OnTarget",
+   "4": "OnDealDamagePerTurn",
+   "5": "BeforeStartOfTurn",
+   "6": "OnDealDamage",
+   "7": "BeforeReceiveDamage",
+   "8": "BeforeDealDamage",
+   "9": "AfterReceiveDamage",
+   "10": "OnReceiveHealing",
+   "11": "OnKnockedOutTurn",
+   "12": "OnBattleEnd",
+   "13": "OnReceiveRage",
+   "14": "AfterTargetSelection",
+   "15": "OnReceiveHealingConsumablesAlso",
+   "16": "OnCharge",
+   "17": "OnAddEffect",
+   "18": "AfterAttack",
+   "19": "OnApplyPerk",
+   "20": "OnCombatantIsStunned",
+   "21": "OnAllHealthLost",
+   "22": "FirstTriggerBeforeTurn",
+   "23": "OnConsumableUsed",
+   "24": "OnReceiveDamageImmediately",
+   "25": "OnProduceRageByAttacked",
+   "26": "AfterChargeEval",
+   "27": "AfterSkillUse",
+   "28": "OnCalculatePerkChance",
+   "29": "OnRemoveBlessing",
+   "30": "OnRemoveCurse",
+   "31": "OnSupportSkillReceived",
+   "32": "OnEndOfTurn",
+   "33": "OnHealPerTurn",
+   "34": "BeforeAttack",
+   "35": "OnSupportHealUsed",
+   "36": "OnAllyDeath",
+   "37": "AfterEnemyRageUsed",
+   "38": "OnEnemyKnockedOut",
+   "39": "AfterOwnRageUsed",
+   "40": "OnRevive",
+   "41": "AfterCoinloss"
+  },
+  "ABH.Shared.Generic.EquipmentSource": {
+   "0": "Loot",
+   "1": "Crafting",
+   "2": "Gatcha",
+   "3": "SetItem",
+   "4": "LootBird",
+   "5": "DailyGift"
+  },
+  "ABH.Shared.Generic.EventCampaignRewardStatus": {
+   "0": "locked",
+   "1": "unlocked_new",
+   "2": "unlocked",
+   "3": "unlocked_new_fallback",
+   "4": "unlocked_fallback",
+   "5": "chest_claimed"
+  },
+  "ABH.Shared.Generic.EventManagerState": {
+   "-1": "Invalid",
+   "0": "Teasing",
+   "1": "Running",
+   "2": "Finished",
+   "3": "FinishedWithoutPoints",
+   "4": "FinishedAndResultIsValid",
+   "5": "FinishedAndConfirmed"
+  },
+  "ABH.Shared.Generic.Faction": {
+   "0": "Birds",
+   "1": "Pigs",
+   "2": "None",
+   "3": "NonAttackablePig"
+  },
+  "ABH.Shared.Generic.GameplayEventType": {
+   "0": "Boss",
+   "1": "Campaign",
+   "2": "Invasion"
+  },
+  "ABH.Shared.Generic.HotspotAnimationState": {
+   "0": "None",
+   "5": "Inactive",
+   "10": "Active",
+   "15": "Open"
+  },
+  "ABH.Shared.Generic.HotspotType": {
+   "0": "Unknown",
+   "1": "Battle",
+   "2": "Resource",
+   "3": "Node"
+  },
+  "ABH.Shared.Generic.HotspotUnlockState": {
+   "0": "Unknown",
+   "1": "Hidden",
+   "2": "Active",
+   "10": "ResolvedNew",
+   "11": "Resolved",
+   "12": "ResolvedBetter"
+  },
+  "ABH.Shared.Generic.InterruptAction": {
+   "0": "none",
+   "1": "support",
+   "2": "resetChain"
+  },
+  "ABH.Shared.Generic.InventoryItemType": {
+   "0": "None",
+   "1": "Resources",
+   "2": "Ingredients",
+   "3": "MainHandEquipment",
+   "4": "OffHandEquipment",
+   "5": "Consumable",
+   "6": "Premium",
+   "7": "Story",
+   "8": "PlayerToken",
+   "9": "Points",
+   "10": "Class",
+   "11": "PlayerStats",
+   "12": "CraftingRecipes",
+   "13": "EventBattleItem",
+   "14": "EventCollectible",
+   "15": "Mastery",
+   "16": "BannerTip",
+   "17": "Banner",
+   "18": "BannerEmblem",
+   "19": "EventCampaignItem",
+   "20": "EventBossItem",
+   "21": "CollectionComponent",
+   "22": "Trophy",
+   "23": "Skin"
+  },
+  "ABH.Shared.Generic.LoadingArea": {
+   "0": "Worldmap",
+   "1": "Camp",
+   "2": "Arena",
+   "3": "Battle",
+   "4": "ChronicleCave"
+  },
+  "ABH.Shared.Generic.LocationType": {
+   "0": "World",
+   "1": "ChronicleCave",
+   "2": "EventCampaign"
+  },
+  "ABH.Shared.Generic.LootTableType": {
+   "0": "Probability",
+   "1": "Weighted",
+   "2": "Inventory",
+   "3": "Wheel",
+   "4": "WheelForced"
+  },
+  "ABH.Shared.Generic.MessageType": {
+   "0": "None",
+   "1": "RequestInvitationMessage",
+   "2": "RequestFriendshipEssenceMessage",
+   "3": "RequestFriendshipGateMessage",
+   "4": "ResponseFriendshipEssenceMessage",
+   "5": "ResponseFriendshipGateMessage",
+   "6": "ResponseBirdBorrowMessage",
+   "7": "ResponseInvitationMessage",
+   "8": "ResponseSpecialUnlockMessage",
+   "9": "ResponseGachaUseMessage",
+   "10": "CustomMessageGameData",
+   "11": "DefeatedFriendMessage",
+   "12": "DefeatedByFriendMessage",
+   "13": "ResponsePvpGachaUseMessage",
+   "14": "WonInPvpChallengeMessage"
+  },
+  "ABH.Shared.Generic.ObjectivesRequirement": {
+   "0": "winTotal",
+   "1": "winRow",
+   "2": "dontHeal",
+   "3": "useBird",
+   "4": "useClass",
+   "5": "notUseBird",
+   "6": "notKill",
+   "7": "notUseRage",
+   "8": "getAmountStars",
+   "9": "killWithRage",
+   "10": "withBirdsAlive",
+   "11": "killAtOnce",
+   "12": "killBird",
+   "13": "protectBird",
+   "14": "winWhileBirdsDead",
+   "15": "killWithBanner",
+   "16": "killBirdsInBattle",
+   "17": "killBannerInEnemyTurn",
+   "18": "killWithBird",
+   "19": "useRage",
+   "20": "killBirdsInRound",
+   "21": "multiUseClasses",
+   "22": "noSupportSkills",
+   "23": "winAfterCoinLose"
+  },
+  "ABH.Shared.Generic.PerkType": {
+   "0": "None",
+   "1": "CriticalStrike",
+   "2": "Bedtime",
+   "3": "ChainAttack",
+   "4": "HocusPokus",
+   "5": "Dispel",
+   "6": "Vigor",
+   "7": "Might",
+   "8": "Vitality",
+   "9": "IncreaseRage",
+   "10": "IncreaseHealing",
+   "11": "ReduceRespawn",
+   "12": "ShareBirdDamage",
+   "13": "Enrage",
+   "14": "MythicProtection",
+   "15": "Finisher",
+   "16": "Stronghold",
+   "17": "Justice"
+  },
+  "ABH.Shared.Generic.PigTargetingBehavior": {
+   "0": "None",
+   "1": "Weakest",
+   "2": "WeakestNoOwnBuff",
+   "3": "Strongest",
+   "4": "StrongestNoOwnDebuff",
+   "5": "Cursed",
+   "6": "Blessed",
+   "7": "Taunting",
+   "8": "TauntingNoOwnBuff",
+   "9": "ChargeTarget",
+   "10": "MostDebuffWeakest",
+   "11": "RedBird",
+   "12": "YellowBird",
+   "13": "WhiteBird",
+   "14": "BlackBird",
+   "15": "BlueBirds",
+   "16": "Self"
+  },
+  "ABH.Shared.Generic.PvPSeasonState": {
+   "-1": "Invalid",
+   "0": "Pending",
+   "1": "Running",
+   "2": "Finished",
+   "3": "FinishedWithoutPoints",
+   "4": "FinishedAndResultIsValid",
+   "5": "FinishedAndConfirmed"
+  },
+  "ABH.Shared.Generic.PvpLeague": {
+   "1": "Wood",
+   "2": "Stone",
+   "3": "Silver",
+   "4": "Gold",
+   "5": "Platin",
+   "6": "Diamond"
+  },
+  "ABH.Shared.Generic.RESTResultEnum": {
+   "0": "Fail",
+   "1": "Timeout",
+   "2": "TokenExpired",
+   "3": "ApiVersionExpired",
+   "4": "DataNotFound",
+   "5": "DatabaseError",
+   "6": "SignatureError",
+   "7": "Success",
+   "8": "BalancingError",
+   "9": "InvalidToken",
+   "10": "BalancingVersionExpired",
+   "11": "TimestampExpired",
+   "12": "PvpDisabled"
+  },
+  "ABH.Shared.Generic.RequirementType": {
+   "0": "None",
+   "1": "PayItem",
+   "2": "HaveItem",
+   "3": "NotHaveItem",
+   "4": "HaveBird",
+   "5": "Level",
+   "6": "CooldownFinished",
+   "7": "IsSpecificWeekday",
+   "8": "IsNotSpecificWeekday",
+   "9": "HaveCurrentHotpsotState",
+   "12": "NotHaveItemWithLevel",
+   "13": "HaveItemWithLevel",
+   "14": "UsedFriends",
+   "15": "HaveUnlockedHotpsot",
+   "16": "NotHaveUnlockedHotpsot",
+   "17": "HaveLessThan",
+   "18": "HaveBirdCount",
+   "19": "HaveAllUpgrades",
+   "20": "NotHaveAllUpgrades",
+   "21": "NotUseBirdInBattle",
+   "22": "UseBirdInBattle",
+   "23": "HaveMasteryFactor",
+   "24": "NotHaveMasteryFactor",
+   "25": "NotHaveClass",
+   "26": "IsConverted",
+   "27": "HaveEventCampaignHotspotState",
+   "28": "HaveTotalItemsInCollection",
+   "29": "LostPvpBattle",
+   "30": "HaveEventScore",
+   "31": "HaveClass",
+   "32": "HaveCurrentChronicleCaveState",
+   "33": "TutorialCompleted",
+   "34": "TotalMoneySpent",
+   "35": "LostUnresolvedHotspot",
+   "36": "UnlockedAllClasses",
+   "37": "BirdMasteryFactorMinimum",
+   "38": "BirdMasteryFactorMaximum",
+   "39": "HighestLeagueReached",
+   "40": "TimeSinceLastPurchase",
+   "41": "DeclinedOffer",
+   "42": "AcceptedOffer",
+   "43": "EndedOffer",
+   "44": "UnlockedAllSkins"
+  },
+  "ABH.Shared.Generic.SaleAvailabilityType": {
+   "0": "Timed",
+   "1": "PersonalTimeWindow",
+   "2": "TimedSequence",
+   "3": "Conditional",
+   "4": "ConditionalCooldown"
+  },
+  "ABH.Shared.Generic.SaleContentType": {
+   "0": "ShopItems",
+   "1": "Mastery",
+   "2": "RainbowRiot",
+   "3": "GenericBundle",
+   "4": "ClassBundle",
+   "5": "SetBundle",
+   "6": "LuckyCoinDiscount",
+   "7": "Chain"
+  },
+  "ABH.Shared.Generic.SaleItemGrouping": {
+   "0": "Simultaneous",
+   "1": "Sequence"
+  },
+  "ABH.Shared.Generic.SaleParameter": {
+   "0": "Price",
+   "1": "Value",
+   "2": "Special",
+   "3": "Buy",
+   "4": "Free"
+  },
+  "ABH.Shared.Generic.ScoreSourceType": {
+   "0": "EventBattle",
+   "1": "EventBattleBoosted",
+   "2": "EventCampaignFallback",
+   "3": "EventCollectible",
+   "4": "PvpObjectiveEasy",
+   "5": "PvpObjectiveMedium",
+   "6": "PvpObjectiveHard",
+   "7": "PvpBattle",
+   "8": "PvpBattleBoosted",
+   "9": "LeaderboardUpdate"
+  },
+  "ABH.Shared.Generic.ScoringStrategy": {
+   "0": "FixedMaximum",
+   "1": "MaximumByStrength",
+   "2": "PvP"
+  },
+  "ABH.Shared.Generic.SkillEffectTypes": {
+   "0": "None",
+   "1": "Blessing",
+   "2": "Curse",
+   "3": "Passive",
+   "4": "Environmental",
+   "5": "SetPassive",
+   "6": "SetHit"
+  },
+  "ABH.Shared.Generic.SkillTargetTypes": {
+   "1": "Attack",
+   "2": "Support",
+   "3": "Passive",
+   "4": "Environmental",
+   "5": "SetPassive",
+   "6": "SetHit"
+  },
+  "ABH.Shared.Generic.VictoryConditionTypes": {
+   "0": "DefeatAll",
+   "1": "DefeatExplicit",
+   "2": "SurviveTurns",
+   "3": "CharacterSurviveTurns",
+   "4": "FinishInTurns"
+  },
+  "ABH.Shared.Models.SocialEventType": {
+   "0": "None",
+   "1": "Trading",
+   "2": "SendMinion"
+  }
+ }
+}

@@ -13,13 +13,13 @@ game restoration projects can use it.
 | Area | Status |
 | --- | --- |
 | [Preserved files]({{ '/preservation.html' | relative_url }}) | Started |
-| [Game data format and tables]({{ '/game-data.html' | relative_url }}) | Tables listed, fields not described |
+| [File format]({{ '/file-format.html' | relative_url }}) and [types]({{ '/reference.html' | relative_url }}) | Names and numbers complete, meanings mostly not described |
 | [Arena and event schedule]({{ '/schedule.html' | relative_url }}) | Complete for the last known file |
 | [Asset service]({{ '/asset-service.html' | relative_url }}) | Partly known |
 | Login and accounts | Being researched |
-| Arena matchmaking, scoring and leagues | Being researched |
+| [Arena]({{ '/arena.html' | relative_url }}) | Settings known, matchmaking and scoring being researched |
 | Save files | Being researched |
-| Event and boss server | Being researched |
+| [Server messages]({{ '/server-messages.html' | relative_url }}) | Fields known, addresses and signing being researched |
 | Changing the client's server address | Being researched |
 | Battle rules and formulas | Not started |
 
