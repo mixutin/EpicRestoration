@@ -15,7 +15,8 @@ P = importlib.util.module_from_spec(_s); _s.loader.exec_module(P)
 
 
 def load(path):
-    b = open(path, "rb").read()
+    with open(path, "rb") as f:
+        b = f.read()
     return gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b
 
 
