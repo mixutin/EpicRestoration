@@ -1,5 +1,5 @@
 ---
-title: Preservation
+title: Preserved files
 description: Checksums for the last Android version and the files the original server still sent.
 ---
 

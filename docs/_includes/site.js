@@ -142,7 +142,7 @@
         $$("tr[data-f], .enum li", t).forEach(r => { const h = q.length > 1 && r.textContent.toLowerCase().includes(q); r.classList.toggle("hit", h && r.tagName === "TR"); inside += h; });
         const ok = !q || name || inside; t.hidden = !ok; t.open = q.length > 1 && inside > 0; n += !!ok; fields += inside;
       });
-      count.textContent = !q ? `${types.length} types` : n ? `${n} types, ${fields} matching fields or values` : "Nothing matches. Try part of a name, such as score or league.";
+      count.textContent = !q ? `${types.length} types and enums` : n ? `${n} matching types and enums, ${fields} matching fields or values` : "Nothing matches. Try part of a name, such as score or league.";
     };
     find.addEventListener("input", run); run();
     const go = () => { const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t && t.classList.contains("type")) { if (t.hidden) { find.value = ""; run(); } t.open = true; t.scrollIntoView(); } };
